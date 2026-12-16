@@ -9,17 +9,29 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+---
+
+## [1.0.0b6] - 2026-12-16
+
 ### Added
-- One package-wide streaming batch budget: `irdl.config.batch_bytes` (64 MiB by default), initialized from `IRDL_BATCH_MIB` for CLI use
-- `Meshgrid3dDataset` (`irdl get 3dmeshgrid`) for the 3D Meshgrid room impulse response dataset, using the shared streamed SOFA writer
+- Six Datasets: ARI, CIPIC, SADIE II, dEchorate, MIRD and 3D Meshgrid (`irdl get 3dmeshgrid`)
+- Direct SOFA downloads from SONICOM for ARI, CIPIC, SADIE II, dEchorate, FABIAN and HUTUBS
+- A shared streaming batch budget (64 MiB by default). Set `irdl.config.batch_bytes` in Python or `IRDL_BATCH_MIB` for the CLI. This limits batch size, not total memory use.
 
 ### Changed
-- Update SRIRACHA to DOI `10.14279/depositonce-26873`, using native SOFA artifacts for all non-raw selections and the new release's HDF5 sources for raw retrieval; full-plane raw requests remain unsupported
-- Replace separate Dataset row limits and byte budgets with the shared setting for streamed IR reads, payload checks, queued compression buffers, and HDF5 export; storage chunk shapes remain automatic
-- Use literal dimension counts with targeted Ruff exceptions instead of duplicated `DIMS` constants
-- Share bounded IR compression and writing across MIRACLE, SRIRACHA, and 3D Meshgrid while keeping Dataset-specific metadata and reformatting separate
-- Bound SOFA-to-HDF5 IR reads by stored chunks and byte size, including single-measurement datasets with many receivers
-- Moved Dataset implementation modules into the `irdl.datasets` subpackage (e.g. `irdl.sonicom` -> `irdl.datasets.sonicom`); top-level imports such as `irdl.CipicDataset` are unchanged
+- **Breaking:** Replace `irdl.MultiRoomTransitionDataset` with `irdl.MrtdDataset`. The CLI command remains `irdl get mrtd`.
+- Moved Dataset modules under `irdl.datasets` (e.g. `irdl.ista` → `irdl.datasets.ista`). Other top-level Dataset imports are unchanged.
+- MIRACLE (`10.14279/depositonce-26877`) and SRIRACHA (`10.14279/depositonce-26873`) now use native SOFA files from DepositOnce when available. Raw retrieval uses HDF5; SRIRACHA full planes remain unavailable as raw files.
+- MIRACLE, SRIRACHA and 3D Meshgrid now share a streaming SOFA writer. SOFA-to-HDF5 export also reads impulse responses in bounded batches, even for a single measurement with many receivers.
+- `irdl list` now shows the Provider for each Dataset
+
+### Fixed
+- Write cache files atomically so failed writes are not reused as complete artifacts
+- Corrected MIRACLE room corners and the view and up directions in generated ISTA SOFA files
+
+### Known issues
+- Converted outputs can contain incorrect or missing positions ([#56](https://github.com/artpelling/irdl/issues/56), [#57](https://github.com/artpelling/irdl/issues/57), [#58](https://github.com/artpelling/irdl/issues/58)).
+- Avoid `irdl cache prune` after a failed retrieval: it can remove the only complete cached artifact ([#59](https://github.com/artpelling/irdl/issues/59)).
 
 ---
 
@@ -28,7 +40,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - `BrasRs8Dataset` for the BRAS-RS8 room impulse response dataset
 - `MyriadDataset` for selectable MYRiAD room and microphone-array responses
-- `MrtdDataset`  by [@Akinesia112](https://github.com/Akinesia112)
+- `MultiRoomTransitionDataset` by [@Akinesia112](https://github.com/Akinesia112)
 
 ### Changed
 - Reorganized dataset implementations by institution while retaining the top-level dataset API
@@ -184,7 +196,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
-[Unreleased]: https://github.com/artpelling/irdl/compare/v1.0.0b5...HEAD
+[Unreleased]: https://github.com/artpelling/irdl/compare/v1.0.0b6...HEAD
+[1.0.0b6]: https://github.com/artpelling/irdl/compare/v1.0.0b5...v1.0.0b6
 [1.0.0b5]: https://github.com/artpelling/irdl/compare/v1.0.0b4...v1.0.0b5
 [1.0.0b4]: https://github.com/artpelling/irdl/compare/v1.0.0b3...v1.0.0b4
 [1.0.0b3]: https://github.com/artpelling/irdl/compare/v1.0.0b2...v1.0.0b3

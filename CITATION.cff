@@ -18,8 +18,8 @@ identifiers:
 repository-code: "https://github.com/artpelling/irdl"
 url: "https://artpelling.github.io/irdl"
 license: "MIT"
-version: "1.0.0"
-date-released: "2026-04-10"
+version: "1.0.0b6"
+date-released: "2026-12-16"
 contact:
   - email: "a.pelling@tu-berlin.de"
     name: "Art J. R. Pelling"
