@@ -1,0 +1,9 @@
+``AriDataset``
+==============
+
+.. currentmodule:: irdl
+
+.. autoclass:: AriDataset
+   :members:
+   :undoc-members: false
+   :show-inheritance:

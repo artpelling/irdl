@@ -1,0 +1,419 @@
+# `irdl`
+
+Handle version flag.
+
+**Usage**:
+
+```console
+$ irdl [OPTIONS] COMMAND [ARGS]...
+```
+
+**Options**:
+
+* `--version`: Show version and exit.
+* `--install-completion`: Install completion for the current shell.
+* `--show-completion`: Show completion for the current shell, to copy it or customize the installation.
+* `--help`: Show this message and exit.
+
+**Commands**:
+
+* `list`: List all available datasets.
+* `cache`: Manage cache directory.
+* `get`: Download datasets.
+
+## `irdl list`
+
+List all available datasets.
+
+**Usage**:
+
+```console
+$ irdl list [OPTIONS]
+```
+
+**Options**:
+
+* `--help`: Show this message and exit.
+
+## `irdl cache`
+
+Manage cache directory.
+
+**Usage**:
+
+```console
+$ irdl cache [OPTIONS] COMMAND [ARGS]...
+```
+
+**Options**:
+
+* `--cache-dir PATH`: Custom cache directory path.
+* `--help`: Show this message and exit.
+
+**Commands**:
+
+* `size`: Show cache directory size.
+* `dir`: Show cache directory path.
+* `clean`: Wipe cache directory.
+* `prune`: Remove unreachable cache items for known...
+
+### `irdl cache size`
+
+Show cache directory size.
+
+**Usage**:
+
+```console
+$ irdl cache size [OPTIONS]
+```
+
+**Options**:
+
+* `-H, --human-readable`: Format size with binary units.
+* `--help`: Show this message and exit.
+
+### `irdl cache dir`
+
+Show cache directory path.
+
+**Usage**:
+
+```console
+$ irdl cache dir [OPTIONS]
+```
+
+**Options**:
+
+* `--help`: Show this message and exit.
+
+### `irdl cache clean`
+
+Wipe cache directory.
+
+**Usage**:
+
+```console
+$ irdl cache clean [OPTIONS]
+```
+
+**Options**:
+
+* `--help`: Show this message and exit.
+
+### `irdl cache prune`
+
+Remove unreachable cache items for known datasets.
+
+**Usage**:
+
+```console
+$ irdl cache prune [OPTIONS]
+```
+
+**Options**:
+
+* `--help`: Show this message and exit.
+
+## `irdl get`
+
+Download datasets.
+
+**Usage**:
+
+```console
+$ irdl get [OPTIONS] COMMAND [ARGS]...
+```
+
+**Options**:
+
+* `--help`: Show this message and exit.
+
+**Commands**:
+
+* `ari`: Download the ARI dataset from SONICOM.
+* `bras-rs8`: Download the Benchmark for Room Acoustical...
+* `cipic`: Download the CIPIC dataset from SONICOM.
+* `dechorate`: Download the dEchorate dataset from...
+* `fabian`: Download the FABIAN dataset from...
+* `hutubs`: Download the HUTUBS dataset from...
+* `3dmeshgrid`: Download the 3D Meshgrid Room Impulse...
+* `miracle`: Download the Microphone Array Impulse...
+* `mird`: Download the Multi-Channel Impulse...
+* `mrtd`: Download the Multi-Room Transition Dataset...
+* `myriad`: Download the Multi-Array Room Acoustic...
+* `sadie`: Download the Spatial Audio for Domestic...
+* `sriracha`: Download the Shoebox Room Impulse Response...
+
+### `irdl get ari`
+
+Download the ARI dataset from SONICOM.
+
+DOI: https://doi.org/10.3758/APP.72.2.454
+
+**Usage**:
+
+```console
+$ irdl get ari [OPTIONS]
+```
+
+**Options**:
+
+* `--subject TEXT`: ARI subject identifier from series B, C, or D, for example &#x27;b_nh10&#x27;, &#x27;c_nh1000&#x27;, or &#x27;d_nh1407&#x27;.  [default: b_nh10]
+* `--kind TEXT`: File type: &#x27;hrtf&#x27; or &#x27;dtf&#x27;.  [default: hrtf]
+* `--cache-dir TEXT`: Cache directory. Default is None, which uses the OS user cache directory or the IRDL_CACHE_DIR environment variable if set.
+* `--export-dir TEXT`: Export directory. Default is None, which keeps output in &lt;cache_dir/ARI/output/&gt;. If specified, output is exported to &lt;export_dir/ARI/&gt;.
+* `--output-format TEXT`: Output format. One of &#x27;pyfar&#x27;, &#x27;numpy&#x27;, &#x27;hdf5&#x27;, &#x27;sofa&#x27;, or &#x27;raw&#x27;.  [default: pyfar]
+* `--help`: Show this message and exit.
+
+### `irdl get bras-rs8`
+
+Download the Benchmark for Room Acoustical Simulation, Reference Scene 8 (BRAS-RS8) dataset from DepositOnce.
+
+DOI: https://doi.org/10.14279/depositonce-25649
+
+**Usage**:
+
+```console
+$ irdl get bras-rs8 [OPTIONS]
+```
+
+**Options**:
+
+* `--scene TEXT`: Scene identifier to download. One of: &#x27;01a&#x27;, &#x27;01b&#x27;, &#x27;01c&#x27;, &#x27;02&#x27;, &#x27;03a&#x27;, &#x27;03b&#x27;, &#x27;03c&#x27;, &#x27;03d&#x27;, &#x27;03e&#x27;.  [default: 01a]
+* `--cache-dir TEXT`: Cache directory. Default is None, which uses the OS user cache directory or the IRDL_CACHE_DIR environment variable if set.
+* `--export-dir TEXT`: Export directory. Default is None, which keeps output in &lt;cache_dir/BRAS-RS8/output/&gt;. If specified, output is exported to &lt;export_dir/BRAS-RS8/&gt;.
+* `--output-format TEXT`: Output format. One of &#x27;pyfar&#x27;, &#x27;numpy&#x27;, &#x27;hdf5&#x27;, &#x27;sofa&#x27;, or &#x27;raw&#x27;.  [default: pyfar]
+* `--help`: Show this message and exit.
+
+### `irdl get cipic`
+
+Download the CIPIC dataset from SONICOM.
+
+DOI: https://doi.org/10.1109/ASPAA.2001.969552
+
+**Usage**:
+
+```console
+$ irdl get cipic [OPTIONS]
+```
+
+**Options**:
+
+* `--subject INTEGER`: CIPIC subject identifier.  [default: 3]
+* `--cache-dir TEXT`: Cache directory. Default is None, which uses the OS user cache directory or the IRDL_CACHE_DIR environment variable if set.
+* `--export-dir TEXT`: Export directory. Default is None, which keeps output in &lt;cache_dir/CIPIC/output/&gt;. If specified, output is exported to &lt;export_dir/CIPIC/&gt;.
+* `--output-format TEXT`: Output format. One of &#x27;pyfar&#x27;, &#x27;numpy&#x27;, &#x27;hdf5&#x27;, &#x27;sofa&#x27;, or &#x27;raw&#x27;.  [default: pyfar]
+* `--help`: Show this message and exit.
+
+### `irdl get dechorate`
+
+Download the dEchorate dataset from Zenodo/SONICOM.
+
+DOI: https://doi.org/10.5281/zenodo.6576203
+
+**Usage**:
+
+```console
+$ irdl get dechorate [OPTIONS]
+```
+
+**Options**:
+
+* `--room-code TEXT`: Six-digit wall configuration code.  [default: 000000]
+* `--source INTEGER`: Directional loudspeaker index from 1 through 9.  [default: 1]
+* `--array INTEGER`: Five-microphone array index from 1 through 6.  [default: 1]
+* `--cache-dir TEXT`: Cache directory. Default is None, which uses the OS user cache directory or the IRDL_CACHE_DIR environment variable if set.
+* `--export-dir TEXT`: Export directory. Default is None, which keeps output in &lt;cache_dir/DECHORATE/output/&gt;. If specified, output is exported to &lt;export_dir/DECHORATE/&gt;.
+* `--output-format TEXT`: Output format. One of &#x27;pyfar&#x27;, &#x27;numpy&#x27;, &#x27;hdf5&#x27;, &#x27;sofa&#x27;, or &#x27;raw&#x27;.  [default: pyfar]
+* `--help`: Show this message and exit.
+
+### `irdl get fabian`
+
+Download the FABIAN dataset from DepositOnce/SONICOM.
+
+DOI: https://doi.org/10.14279/depositonce-5718.5
+
+**Usage**:
+
+```console
+$ irdl get fabian [OPTIONS]
+```
+
+**Options**:
+
+* `--kind TEXT`: Type of HRTF to download. Either &#x27;measured&#x27; or &#x27;simulated&#x27;.  [default: measured]
+* `--hato INTEGER`: Head-above-torso-rotation of HRTFs in degrees. One of: 0, 10, 20, 30, 40, 50, 310, 320, 330, 340, 350.  [default: 0]
+* `--cache-dir TEXT`: Cache directory. Default is None, which uses the OS user cache directory or the IRDL_CACHE_DIR environment variable if set.
+* `--export-dir TEXT`: Export directory. Default is None, which keeps output in &lt;cache_dir/FABIAN/output/&gt;. If specified, output is exported to &lt;export_dir/FABIAN/&gt;.
+* `--output-format TEXT`: Output format. One of &#x27;pyfar&#x27;, &#x27;numpy&#x27;, &#x27;hdf5&#x27;, &#x27;sofa&#x27;, or &#x27;raw&#x27;.  [default: pyfar]
+* `--help`: Show this message and exit.
+
+### `irdl get hutubs`
+
+Download the HUTUBS dataset from DepositOnce/SONICOM.
+
+DOI: https://doi.org/10.14279/depositonce-8487
+
+**Usage**:
+
+```console
+$ irdl get hutubs [OPTIONS]
+```
+
+**Options**:
+
+* `--subject INTEGER`: Subject identifier. Must be an integer in the range 1 to 96.  [default: 1]
+* `--kind TEXT`: HUTUBS HRIR variant. Either &#x27;measured&#x27; or &#x27;simulated&#x27;.  [default: measured]
+* `--cache-dir TEXT`: Cache directory. Default is None, which uses the OS user cache directory or the IRDL_CACHE_DIR environment variable if set.
+* `--export-dir TEXT`: Export directory. Default is None, which keeps output in &lt;cache_dir/HUTUBS/output/&gt;. If specified, output is exported to &lt;export_dir/HUTUBS/&gt;.
+* `--output-format TEXT`: Output format. One of &#x27;pyfar&#x27;, &#x27;numpy&#x27;, &#x27;hdf5&#x27;, &#x27;sofa&#x27;, or &#x27;raw&#x27;.  [default: pyfar]
+* `--help`: Show this message and exit.
+
+### `irdl get 3dmeshgrid`
+
+Download the 3D Meshgrid Room Impulse Response dataset from Zenodo.
+
+DOI: https://doi.org/10.5281/zenodo.17051811
+
+**Usage**:
+
+```console
+$ irdl get 3dmeshgrid [OPTIONS]
+```
+
+**Options**:
+
+* `--speaker INTEGER`: Loudspeaker position to retrieve, from 1 to 4.  [default: 1]
+* `--cache-dir TEXT`: Cache directory. Default is None, which uses the OS user cache directory or the IRDL_CACHE_DIR environment variable if set.
+* `--export-dir TEXT`: Export directory. Default is None, which keeps output in &lt;cache_dir/3DMESHGRID/output/&gt;. If specified, output is exported to &lt;export_dir/3DMESHGRID/&gt;.
+* `--output-format TEXT`: Output format. One of &#x27;pyfar&#x27;, &#x27;numpy&#x27;, &#x27;hdf5&#x27;, &#x27;sofa&#x27;, or &#x27;raw&#x27;.  [default: pyfar]
+* `--help`: Show this message and exit.
+
+### `irdl get miracle`
+
+Download the Microphone Array Impulse Response Dataset for Acoustic Learning (MIRACLE) from DepositOnce.
+
+DOI: https://doi.org/10.14279/depositonce-26877
+
+**Usage**:
+
+```console
+$ irdl get miracle [OPTIONS]
+```
+
+**Options**:
+
+* `--scenario TEXT`: Scenario to download. One of &#x27;A1&#x27;, &#x27;A2&#x27;, &#x27;D1&#x27;, or &#x27;R2&#x27;.  [default: A1]
+* `--dataset-split TEXT`: Dataset split. One of &#x27;C1&#x27;, &#x27;C2&#x27;, &#x27;C3&#x27;, &#x27;C4&#x27;, or None. Dense scenarios (&#x27;D1&#x27;) cannot be split. Default is None.
+* `--cache-dir TEXT`: Cache directory. Default is None, which uses the OS user cache directory or the IRDL_CACHE_DIR environment variable if set.
+* `--export-dir TEXT`: Export directory. Default is None, which keeps output in &lt;cache_dir/MIRACLE/output/&gt;. If specified, output is exported to &lt;export_dir/MIRACLE/&gt;.
+* `--output-format TEXT`: Output format. One of &#x27;pyfar&#x27;, &#x27;numpy&#x27;, &#x27;hdf5&#x27;, &#x27;sofa&#x27;, or &#x27;raw&#x27;.  [default: pyfar]
+* `--help`: Show this message and exit.
+
+### `irdl get mird`
+
+Download the Multi-Channel Impulse Response Database (MIRD) from RWTH Aachen.
+
+DOI: https://doi.org/10.1109/IWAENC.2014.6954309
+
+**Usage**:
+
+```console
+$ irdl get mird [OPTIONS]
+```
+
+**Options**:
+
+* `--t60 FLOAT`: Reverberation time in seconds. One of 0.16, 0.36, or 0.61.  [default: 0.16]
+* `--spacing INTEGER`: Nominal inter-microphone spacing in centimetres. One of 3, 4, or 8.  [default: 8]
+* `--distance TEXT`: Source distance in metres. One of 1, 2, or &#x27;both&#x27;. Each selected distance includes all 13 measured azimuths.  [default: both]
+* `--cache-dir TEXT`: Cache directory. Default is None, which uses the OS user cache directory or the IRDL_CACHE_DIR environment variable if set.
+* `--export-dir TEXT`: Export directory. Default is None, which keeps output in &lt;cache_dir/MIRD/output/&gt;. If specified, output is exported to &lt;export_dir/MIRD/&gt;.
+* `--output-format TEXT`: Output format. One of &#x27;pyfar&#x27;, &#x27;numpy&#x27;, &#x27;hdf5&#x27;, &#x27;sofa&#x27;, or &#x27;raw&#x27;.  [default: pyfar]
+* `--remove-delay / --no-remove-delay`: Remove MIRD&#x27;s recorded additional delay.  [default: remove-delay]
+* `--help`: Show this message and exit.
+
+### `irdl get mrtd`
+
+Download the Multi-Room Transition Dataset (MRTD) from Zenodo.
+
+DOI: https://doi.org/10.5281/zenodo.13341566
+
+**Usage**:
+
+```console
+$ irdl get mrtd [OPTIONS]
+```
+
+**Options**:
+
+* `--environment TEXT`: Acoustic environment. One of &#x27;hallways-lecturehall&#x27;, &#x27;offices&#x27;, or &#x27;workshops&#x27;.  [default: offices]
+* `--receiver TEXT`: &#x27;kemar&#x27; selects the binaural KEMAR and &#x27;zoom&#x27; selects the four-channel Zoom H3-VR.  [default: kemar]
+* `--loudspeaker INTEGER`: Stationary loudspeaker number from 1 through 4.  [default: 1]
+* `--cache-dir TEXT`: Cache directory. Default is None, which uses the OS user cache directory or the IRDL_CACHE_DIR environment variable if set.
+* `--export-dir TEXT`: Export directory. Default is None, which keeps output in &lt;cache_dir/MRTD/output/&gt;. If specified, output is exported to &lt;export_dir/MRTD/&gt;.
+* `--output-format TEXT`: Output format. One of &#x27;pyfar&#x27;, &#x27;numpy&#x27;, &#x27;hdf5&#x27;, &#x27;sofa&#x27;, or &#x27;raw&#x27;.  [default: pyfar]
+* `--help`: Show this message and exit.
+
+### `irdl get myriad`
+
+Download the Multi-Array Room Acoustic Database (MYRiAD) from Zenodo.
+
+DOI: https://doi.org/10.5281/zenodo.7389996
+
+**Usage**:
+
+```console
+$ irdl get myriad [OPTIONS]
+```
+
+**Options**:
+
+* `--room TEXT`: Room to load. Either &#x27;SAL&#x27; or &#x27;AIL&#x27;.  [default: SAL]
+* `--array TEXT`: Microphone array group(s) to load. One of &#x27;dummy_head&#x27;, &#x27;bte-pieces&#x27;, &#x27;external-microphones&#x27;, &#x27;circular-microphone-array&#x27;, a comma-separated combination of these (e.g. &#x27;dummy_head,bte-pieces&#x27;), or &#x27;all&#x27; for every group available in the room. A list of group names is also accepted via the Python API. The circular array is only available in &#x27;AIL&#x27;.  [default: all]
+* `--config TEXT`: Microphone configuration placement in the AIL. Either &#x27;P1&#x27; or &#x27;P2&#x27;. Ignored for the SAL.  [default: P1]
+* `--cache-dir TEXT`: Cache directory. Default is None, which uses the OS user cache directory or the IRDL_CACHE_DIR environment variable if set.
+* `--export-dir TEXT`: Export directory. Default is None, which keeps output in &lt;cache_dir/MYRIAD/output/&gt;. If specified, output is exported to &lt;export_dir/MYRIAD/&gt;.
+* `--output-format TEXT`: Output format. One of &#x27;pyfar&#x27;, &#x27;numpy&#x27;, &#x27;hdf5&#x27;, &#x27;sofa&#x27;, or &#x27;raw&#x27;.  [default: pyfar]
+* `--help`: Show this message and exit.
+
+### `irdl get sadie`
+
+Download the Spatial Audio for Domestic Interactive Entertainment (SADIE II) dataset from SONICOM.
+
+DOI: https://doi.org/10.3390/app8112029
+
+**Usage**:
+
+```console
+$ irdl get sadie [OPTIONS]
+```
+
+**Options**:
+
+* `--subject TEXT`: SADIE II listener or dummy-head identifier. One of &#x27;D1&#x27;, &#x27;D2&#x27;, or &#x27;H3&#x27; through &#x27;H20&#x27;.  [default: H3]
+* `--cache-dir TEXT`: Cache directory. Default is None, which uses the OS user cache directory or the IRDL_CACHE_DIR environment variable if set.
+* `--export-dir TEXT`: Export directory. Default is None, which keeps output in &lt;cache_dir/SADIE/output/&gt;. If specified, output is exported to &lt;export_dir/SADIE/&gt;.
+* `--output-format TEXT`: Output format. One of &#x27;pyfar&#x27;, &#x27;numpy&#x27;, &#x27;hdf5&#x27;, &#x27;sofa&#x27;, or &#x27;raw&#x27;.  [default: pyfar]
+* `--help`: Show this message and exit.
+
+### `irdl get sriracha`
+
+Download the Shoebox Room Impulse Response Archive with Varying Absorption (SRIRACHA) from DepositOnce.
+
+DOI: https://doi.org/10.14279/depositonce-26873
+
+**Usage**:
+
+```console
+$ irdl get sriracha [OPTIONS]
+```
+
+**Options**:
+
+* `--scenario TEXT`: Scenario to download. One of &#x27;SR1&#x27;, &#x27;SRA1&#x27;, &#x27;SR1-D&#x27;, &#x27;SRA1-D&#x27;, &#x27;SR2&#x27;, &#x27;SRA2&#x27;, &#x27;SR2-D&#x27;, or &#x27;SRA2-D&#x27;.  [default: SR1-D]
+* `--dataset-split TEXT`: Dataset split for full-plane scenarios. One of &#x27;C1&#x27;, &#x27;C2&#x27;, &#x27;C3&#x27;, &#x27;C4&#x27;, or None. Dense scenarios (ending in &#x27;-D&#x27;) do not have splits. Default is None.
+* `--cache-dir TEXT`: Cache directory. Default is None, which uses the OS user cache directory or the IRDL_CACHE_DIR environment variable if set.
+* `--export-dir TEXT`: Export directory. Default is None, which keeps output in &lt;cache_dir/SRIRACHA/output/&gt;. If specified, output is exported to &lt;export_dir/SRIRACHA/&gt;.
+* `--output-format TEXT`: Output format. One of &#x27;pyfar&#x27;, &#x27;numpy&#x27;, &#x27;hdf5&#x27;, &#x27;sofa&#x27;, or &#x27;raw&#x27;.  [default: pyfar]
+* `--help`: Show this message and exit.

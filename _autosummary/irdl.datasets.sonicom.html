@@ -1,0 +1,832 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>sonicom &#8212; irdl  documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=cb8930eaaf36d9849b67"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67" />
+
+    <script src="../_static/documentation_options.js?v=5929fcd5"></script>
+    <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=30646c52"></script>
+    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_autosummary/irdl.datasets.sonicom';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="uec" href="irdl.datasets.uec.html" />
+    <link rel="prev" title="ista" href="irdl.datasets.ista.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="1.0.0b6" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">irdl</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div>
+        </div>
+      
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/artpelling/irdl" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://pypi.org/project/irdl" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><img src="../_static/pypi.svg" class="icon-link-image" alt="PyPI"/></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+      <div class="sidebar-header-items__center">
+        
+          
+            <div class="navbar-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+          
+        
+      </div>
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/artpelling/irdl" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://pypi.org/project/irdl" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><img src="../_static/pypi.svg" class="icon-link-image" alt="PyPI"/></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  <div class="sidebar-primary-items__start sidebar-primary__section">
+    
+        <div class="sidebar-primary-item">
+
+<nav class="bd-docs-nav bd-links"
+     aria-label="Section Navigation">
+  <div class="bd-toc-item navbar-nav"><ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../index.html">Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../getting_started.html">Getting started</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../installation.html">Installation</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../datasets/index.html">Datasets</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../_generated/datasets/room_impulse_responses.html">Room Impulse Responses</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../_generated/datasets/bras_rs8_dataset.html"><code class="docutils literal notranslate"><span class="pre">BrasRs8Dataset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../_generated/datasets/dechorate_dataset.html"><code class="docutils literal notranslate"><span class="pre">DechorateDataset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../_generated/datasets/meshgrid3d_dataset.html"><code class="docutils literal notranslate"><span class="pre">Meshgrid3dDataset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../_generated/datasets/miracle_dataset.html"><code class="docutils literal notranslate"><span class="pre">MiracleDataset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../_generated/datasets/mird_dataset.html"><code class="docutils literal notranslate"><span class="pre">MirdDataset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../_generated/datasets/mrtd_dataset.html"><code class="docutils literal notranslate"><span class="pre">MrtdDataset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../_generated/datasets/myriad_dataset.html"><code class="docutils literal notranslate"><span class="pre">MyriadDataset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../_generated/datasets/sriracha_dataset.html"><code class="docutils literal notranslate"><span class="pre">SrirachaDataset</span></code></a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../_generated/datasets/head-related_impulse_responses.html">Head-Related Impulse Responses</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../_generated/datasets/ari_dataset.html"><code class="docutils literal notranslate"><span class="pre">AriDataset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../_generated/datasets/cipic_dataset.html"><code class="docutils literal notranslate"><span class="pre">CipicDataset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../_generated/datasets/fabian_dataset.html"><code class="docutils literal notranslate"><span class="pre">FabianDataset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../_generated/datasets/hutubs_dataset.html"><code class="docutils literal notranslate"><span class="pre">HutubsDataset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../_generated/datasets/sadie_dataset.html"><code class="docutils literal notranslate"><span class="pre">SadieDataset</span></code></a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="../reference/index.html">Reference</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2 current active has-children"><a class="reference internal" href="../reference/python_api.html">Python API</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="irdl.base.html"><code class="docutils literal notranslate"><span class="pre">base</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="irdl.config.html"><code class="docutils literal notranslate"><span class="pre">config</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="irdl.datasets.aalto.html"><code class="docutils literal notranslate"><span class="pre">aalto</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="irdl.datasets.akt.html"><code class="docutils literal notranslate"><span class="pre">akt</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="irdl.datasets.barilan.html"><code class="docutils literal notranslate"><span class="pre">barilan</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="irdl.datasets.esat.html"><code class="docutils literal notranslate"><span class="pre">esat</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="irdl.datasets.iks.html"><code class="docutils literal notranslate"><span class="pre">iks</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="irdl.datasets.ista.html"><code class="docutils literal notranslate"><span class="pre">ista</span></code></a></li>
+<li class="toctree-l3 current active"><a class="current reference internal" href="#"><code class="docutils literal notranslate"><span class="pre">sonicom</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="irdl.datasets.uec.html"><code class="docutils literal notranslate"><span class="pre">uec</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="irdl.cli.html"><code class="docutils literal notranslate"><span class="pre">cli</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="irdl.downloader.html"><code class="docutils literal notranslate"><span class="pre">downloader</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="irdl.logging.html"><code class="docutils literal notranslate"><span class="pre">logging</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="irdl.repositories.html"><code class="docutils literal notranslate"><span class="pre">repositories</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="irdl.utils.html"><code class="docutils literal notranslate"><span class="pre">utils</span></code></a></li>
+</ul>
+</details></li>
+<li class="toctree-l2"><a class="reference internal" href="../reference/cli.html">Command Line Interface</a></li>
+
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../contributor-guide/index.html">Contributor Guide</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../contributor-guide/processing_flow.html">Processing flow</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contributor-guide/adding_dataset.html">Adding a new Dataset</a></li>
+</ul>
+</details></li>
+</ul>
+</div>
+</nav></div>
+    
+  </div>
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-home"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../reference/index.html" class="nav-link">Reference</a></li>
+    
+    
+    <li class="breadcrumb-item"><a href="../reference/python_api.html" class="nav-link">Python API</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis"><code class="docutils literal notranslate"><span class="pre">sonicom</span></code></span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="module-irdl.datasets.sonicom">
+<span id="sonicom"></span><h1><code class="docutils literal notranslate"><span class="pre">sonicom</span></code><a class="headerlink" href="#module-irdl.datasets.sonicom" title="Link to this heading">#</a></h1>
+<p>Datasets available through the SONICOM Ecosystem.</p>
+<p>Currently this module hosts:
+- ARI: HRTFs from the ARI database.
+- CIPIC: The CIPIC HRTF Database.
+- SADIE II: SADIE II Database.</p>
+<dl class="py class">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom.AriDataset">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">irdl.datasets.sonicom.</span></span><span class="sig-name descname"><span class="pre">AriDataset</span></span><a class="headerlink" href="#irdl.datasets.sonicom.AriDataset" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <a class="reference internal" href="#irdl.datasets.sonicom.SonicomBaseDataset" title="irdl.datasets.sonicom.SonicomBaseDataset"><code class="xref py py-class docutils literal notranslate"><span class="pre">SonicomBaseDataset</span></code></a>, <a class="reference internal" href="irdl.base.html#irdl.base.BaseDataset" title="irdl.base.BaseDataset"><code class="xref py py-class docutils literal notranslate"><span class="pre">BaseDataset</span></code></a></p>
+<p>Download the ARI dataset from SONICOM.</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom.AriDataset._category">
+<span class="sig-name descname"><span class="pre">_category</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'head-related_impulse_responses'</span></span><a class="headerlink" href="#irdl.datasets.sonicom.AriDataset._category" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom.AriDataset._database_ids">
+<span class="sig-name descname"><span class="pre">_database_ids</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.ClassVar" title="(in Python v3.15)"><span class="pre">ClassVar</span></a></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">{'b':</span> <span class="pre">14,</span> <span class="pre">'c':</span> <span class="pre">16,</span> <span class="pre">'d':</span> <span class="pre">18}</span></span><a class="headerlink" href="#irdl.datasets.sonicom.AriDataset._database_ids" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom.AriDataset._direct_sofa">
+<span class="sig-name descname"><span class="pre">_direct_sofa</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">source_filename</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple" title="(in Python v3.15)"><span class="pre">tuple</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple" title="(in Python v3.15)"><span class="pre">tuple</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple" title="(in Python v3.15)"><span class="pre">tuple</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#irdl.datasets.sonicom.AriDataset._direct_sofa" title="Link to this definition">#</a></dt>
+<dd><p>Resolve an ARI SOFA artifact and digest through its series manifest.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom.AriDataset._source_filename">
+<span class="sig-name descname"><span class="pre">_source_filename</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">dataset_kwargs</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span></span><a class="headerlink" href="#irdl.datasets.sonicom.AriDataset._source_filename" title="Link to this definition">#</a></dt>
+<dd><p>Return the native SONICOM filename for the requested ARI file.</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom.AriDataset._subjects">
+<span class="sig-name descname"><span class="pre">_subjects</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">frozenset({'b_nh10',</span> <span class="pre">'b_nh102',</span> <span class="pre">'b_nh103',</span> <span class="pre">'b_nh104',</span> <span class="pre">'b_nh11',</span> <span class="pre">'b_nh110',</span> <span class="pre">'b_nh111',</span> <span class="pre">'b_nh115',</span> <span class="pre">'b_nh12',</span> <span class="pre">'b_nh120',</span> <span class="pre">'b_nh122',</span> <span class="pre">'b_nh123',</span> <span class="pre">'b_nh128',</span> <span class="pre">'b_nh129',</span> <span class="pre">'b_nh13',</span> <span class="pre">'b_nh130',</span> <span class="pre">'b_nh131',</span> <span class="pre">'b_nh132',</span> <span class="pre">'b_nh133',</span> <span class="pre">'b_nh134',</span> <span class="pre">'b_nh135',</span> <span class="pre">'b_nh136',</span> <span class="pre">'b_nh137',</span> <span class="pre">'b_nh138',</span> <span class="pre">'b_nh139',</span> <span class="pre">'b_nh14',</span> <span class="pre">'b_nh140',</span> <span class="pre">'b_nh143',</span> <span class="pre">'b_nh146',</span> <span class="pre">'b_nh15',</span> <span class="pre">'b_nh154',</span> <span class="pre">'b_nh156',</span> <span class="pre">'b_nh157',</span> <span class="pre">'b_nh158',</span> <span class="pre">'b_nh159',</span> <span class="pre">'b_nh16',</span> <span class="pre">'b_nh160',</span> <span class="pre">'b_nh161',</span> <span class="pre">'b_nh162',</span> <span class="pre">'b_nh163',</span> <span class="pre">'b_nh164',</span> <span class="pre">'b_nh165',</span> <span class="pre">'b_nh166',</span> <span class="pre">'b_nh167',</span> <span class="pre">'b_nh168',</span> <span class="pre">'b_nh17',</span> <span class="pre">'b_nh170',</span> <span class="pre">'b_nh173',</span> <span class="pre">'b_nh174',</span> <span class="pre">'b_nh18',</span> <span class="pre">'b_nh19',</span> <span class="pre">'b_nh2',</span> <span class="pre">'b_nh206',</span> <span class="pre">'b_nh207',</span> <span class="pre">'b_nh209',</span> <span class="pre">'b_nh21',</span> <span class="pre">'b_nh210',</span> <span class="pre">'b_nh211',</span> <span class="pre">'b_nh22',</span> <span class="pre">'b_nh225',</span> <span class="pre">'b_nh226',</span> <span class="pre">'b_nh227',</span> <span class="pre">'b_nh228',</span> <span class="pre">'b_nh229',</span> <span class="pre">'b_nh230',</span> <span class="pre">'b_nh231',</span> <span class="pre">'b_nh232',</span> <span class="pre">'b_nh233',</span> <span class="pre">'b_nh234',</span> <span class="pre">'b_nh235',</span> <span class="pre">'b_nh236',</span> <span class="pre">'b_nh240',</span> <span class="pre">'b_nh241',</span> <span class="pre">'b_nh242',</span> <span class="pre">'b_nh246',</span> <span class="pre">'b_nh249',</span> <span class="pre">'b_nh25',</span> <span class="pre">'b_nh251',</span> <span class="pre">'b_nh252',</span> <span class="pre">'b_nh253',</span> <span class="pre">'b_nh257',</span> <span class="pre">'b_nh258',</span> <span class="pre">'b_nh259',</span> <span class="pre">'b_nh27',</span> <span class="pre">'b_nh28',</span> <span class="pre">'b_nh29',</span> <span class="pre">'b_nh30',</span> <span class="pre">'b_nh31',</span> <span class="pre">'b_nh32',</span> <span class="pre">'b_nh33',</span> <span class="pre">'b_nh34',</span> <span class="pre">'b_nh35',</span> <span class="pre">'b_nh36',</span> <span class="pre">'b_nh38',</span> <span class="pre">'b_nh39',</span> <span class="pre">'b_nh4',</span> <span class="pre">'b_nh40',</span> <span class="pre">'b_nh41',</span> <span class="pre">'b_nh42',</span> <span class="pre">'b_nh43',</span> <span class="pre">'b_nh46',</span> <span class="pre">'b_nh47',</span> <span class="pre">'b_nh5',</span> <span class="pre">'b_nh52',</span> <span class="pre">'b_nh53',</span> <span class="pre">'b_nh54',</span> <span class="pre">'b_nh55',</span> <span class="pre">'b_nh56',</span> <span class="pre">'b_nh57',</span> <span class="pre">'b_nh58',</span> <span class="pre">'b_nh59',</span> <span class="pre">'b_nh60',</span> <span class="pre">'b_nh61',</span> <span class="pre">'b_nh62',</span> <span class="pre">'b_nh63',</span> <span class="pre">'b_nh64',</span> <span class="pre">'b_nh65',</span> <span class="pre">'b_nh66',</span> <span class="pre">'b_nh677',</span> <span class="pre">'b_nh68',</span> <span class="pre">'b_nh690',</span> <span class="pre">'b_nh70',</span> <span class="pre">'b_nh708',</span> <span class="pre">'b_nh709',</span> <span class="pre">'b_nh71',</span> <span class="pre">'b_nh710',</span> <span class="pre">'b_nh711',</span> <span class="pre">'b_nh719',</span> <span class="pre">'b_nh72',</span> <span class="pre">'b_nh720',</span> <span class="pre">'b_nh724',</span> <span class="pre">'b_nh74',</span> <span class="pre">'b_nh740',</span> <span class="pre">'b_nh741',</span> <span class="pre">'b_nh742',</span> <span class="pre">'b_nh768',</span> <span class="pre">'b_nh769',</span> <span class="pre">'b_nh770',</span> <span class="pre">'b_nh771',</span> <span class="pre">'b_nh772',</span> <span class="pre">'b_nh777',</span> <span class="pre">'b_nh778',</span> <span class="pre">'b_nh779',</span> <span class="pre">'b_nh780',</span> <span class="pre">'b_nh781',</span> <span class="pre">'b_nh783',</span> <span class="pre">'b_nh784',</span> <span class="pre">'b_nh785',</span> <span class="pre">'b_nh786',</span> <span class="pre">'b_nh787',</span> <span class="pre">'b_nh788',</span> <span class="pre">'b_nh789',</span> <span class="pre">'b_nh790',</span> <span class="pre">'b_nh791',</span> <span class="pre">'b_nh792',</span> <span class="pre">'b_nh793',</span> <span class="pre">'b_nh794',</span> <span class="pre">'b_nh795',</span> <span class="pre">'b_nh796',</span> <span class="pre">'b_nh8',</span> <span class="pre">'b_nh805',</span> <span class="pre">'b_nh821',</span> <span class="pre">'b_nh822',</span> <span class="pre">'b_nh825',</span> <span class="pre">'b_nh826',</span> <span class="pre">'b_nh827',</span> <span class="pre">'b_nh828',</span> <span class="pre">'b_nh829',</span> <span class="pre">'b_nh830',</span> <span class="pre">'b_nh89',</span> <span class="pre">'b_nh90',</span> <span class="pre">'b_nh91',</span> <span class="pre">'b_nh92',</span> <span class="pre">'b_nh93',</span> <span class="pre">'b_nh94',</span> <span class="pre">'b_nh95',</span> <span class="pre">'b_nh96',</span> <span class="pre">'c_nh1000',</span> <span class="pre">'c_nh1001',</span> <span class="pre">'c_nh1002',</span> <span class="pre">'c_nh1003',</span> <span class="pre">'c_nh1004',</span> <span class="pre">'c_nh1005',</span> <span class="pre">'c_nh1006',</span> <span class="pre">'c_nh1007',</span> <span class="pre">'c_nh1008',</span> <span class="pre">'c_nh1009',</span> <span class="pre">'c_nh1010',</span> <span class="pre">'c_nh1015',</span> <span class="pre">'c_nh1019',</span> <span class="pre">'c_nh1020',</span> <span class="pre">'c_nh1055',</span> <span class="pre">'c_nh1097',</span> <span class="pre">'c_nh1098',</span> <span class="pre">'c_nh1108',</span> <span class="pre">'c_nh1111',</span> <span class="pre">'c_nh1112',</span> <span class="pre">'c_nh1113',</span> <span class="pre">'c_nh1114',</span> <span class="pre">'c_nh1117',</span> <span class="pre">'c_nh1134',</span> <span class="pre">'c_nh1160',</span> <span class="pre">'c_nh214',</span> <span class="pre">'c_nh676',</span> <span class="pre">'c_nh678',</span> <span class="pre">'c_nh831',</span> <span class="pre">'c_nh834',</span> <span class="pre">'c_nh838',</span> <span class="pre">'c_nh839',</span> <span class="pre">'c_nh840',</span> <span class="pre">'c_nh841',</span> <span class="pre">'c_nh842',</span> <span class="pre">'c_nh843',</span> <span class="pre">'c_nh849',</span> <span class="pre">'c_nh852',</span> <span class="pre">'c_nh853',</span> <span class="pre">'c_nh854',</span> <span class="pre">'c_nh855',</span> <span class="pre">'c_nh856',</span> <span class="pre">'c_nh857',</span> <span class="pre">'c_nh858',</span> <span class="pre">'c_nh859',</span> <span class="pre">'c_nh860',</span> <span class="pre">'c_nh868',</span> <span class="pre">'c_nh869',</span> <span class="pre">'c_nh873',</span> <span class="pre">'c_nh874',</span> <span class="pre">'c_nh877',</span> <span class="pre">'c_nh879',</span> <span class="pre">'c_nh881',</span> <span class="pre">'c_nh882',</span> <span class="pre">'c_nh883',</span> <span class="pre">'c_nh884',</span> <span class="pre">'c_nh885',</span> <span class="pre">'c_nh887',</span> <span class="pre">'c_nh888',</span> <span class="pre">'c_nh889',</span> <span class="pre">'c_nh890',</span> <span class="pre">'c_nh891',</span> <span class="pre">'c_nh892',</span> <span class="pre">'c_nh896',</span> <span class="pre">'c_nh898',</span> <span class="pre">'c_nh899',</span> <span class="pre">'c_nh903',</span> <span class="pre">'c_nh904',</span> <span class="pre">'c_nh905',</span> <span class="pre">'c_nh906',</span> <span class="pre">'c_nh911',</span> <span class="pre">'c_nh912',</span> <span class="pre">'c_nh938',</span> <span class="pre">'c_nh950',</span> <span class="pre">'c_nh951',</span> <span class="pre">'c_nh952',</span> <span class="pre">'c_nh990',</span> <span class="pre">'c_nh998',</span> <span class="pre">'d_nh1059',</span> <span class="pre">'d_nh1188',</span> <span class="pre">'d_nh1189',</span> <span class="pre">'d_nh1190',</span> <span class="pre">'d_nh1191',</span> <span class="pre">'d_nh1196',</span> <span class="pre">'d_nh1229',</span> <span class="pre">'d_nh1230',</span> <span class="pre">'d_nh1293',</span> <span class="pre">'d_nh1379',</span> <span class="pre">'d_nh1397',</span> <span class="pre">'d_nh1402',</span> <span class="pre">'d_nh1404',</span> <span class="pre">'d_nh1407'})</span></span><a class="headerlink" href="#irdl.datasets.sonicom.AriDataset._subjects" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom.AriDataset._validate_params">
+<span class="sig-name descname"><span class="pre">_validate_params</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">dataset_kwargs</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span></span><a class="headerlink" href="#irdl.datasets.sonicom.AriDataset._validate_params" title="Link to this definition">#</a></dt>
+<dd><p>Validate the ARI subject identifier and file type.</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom.AriDataset.doi">
+<span class="sig-name descname"><span class="pre">doi</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'10.3758/APP.72.2.454'</span></span><a class="headerlink" href="#irdl.datasets.sonicom.AriDataset.doi" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom.AriDataset.get">
+<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">get</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">subject</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'b_nh10'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">kind</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'hrtf'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cache_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><span class="pre">Path</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">export_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><span class="pre">Path</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">output_format</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'pyfar'</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#dict" title="(in Python v3.15)"><span class="pre">dict</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><span class="pre">Path</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span></span><a class="headerlink" href="#irdl.datasets.sonicom.AriDataset.get" title="Link to this definition">#</a></dt>
+<dd><p>Download the ARI dataset from SONICOM.</p>
+<p>DOI: <a class="reference external" href="https://doi.org/10.3758/APP.72.2.454">https://doi.org/10.3758/APP.72.2.454</a></p>
+<dl class="field-list">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><dl>
+<dt><strong>cache_dir</strong><span class="classifier"><a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">pathlib.Path</span></code></a> or <a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="docutils literal notranslate"><span class="pre">str</span></code></a> or <a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="docutils literal notranslate"><span class="pre">None</span></code></a>, <code class="xref py py-obj docutils literal notranslate"><span class="pre">optional</span></code></span></dt><dd><p>Cache directory. Default is None, which uses the OS user cache directory
+or the <cite>IRDL_CACHE_DIR</cite> environment variable if set.</p>
+</dd>
+<dt><strong>export_dir</strong><span class="classifier"><a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">pathlib.Path</span></code></a> or <a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="docutils literal notranslate"><span class="pre">str</span></code></a> or <a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="docutils literal notranslate"><span class="pre">None</span></code></a>, <code class="xref py py-obj docutils literal notranslate"><span class="pre">optional</span></code></span></dt><dd><p>Export directory. Default is None, which keeps output in &lt;cache_dir/ARI/output/&gt;.
+If specified, output is exported to &lt;export_dir/ARI/&gt;.</p>
+</dd>
+<dt><strong>output_format</strong><span class="classifier"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="docutils literal notranslate"><span class="pre">str</span></code></a>, <code class="xref py py-obj docutils literal notranslate"><span class="pre">optional</span></code></span></dt><dd><p>Output format. One of ‘pyfar’, ‘numpy’, ‘hdf5’, ‘sofa’, or ‘raw’.</p>
+</dd>
+<dt><strong>subject</strong><span class="classifier"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="docutils literal notranslate"><span class="pre">str</span></code></a>, <code class="xref py py-obj docutils literal notranslate"><span class="pre">optional</span></code></span></dt><dd><p>ARI subject identifier from series B, C, or D, for example ‘b_nh10’,
+‘c_nh1000’, or ‘d_nh1407’.</p>
+</dd>
+<dt><strong>kind</strong><span class="classifier"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="docutils literal notranslate"><span class="pre">str</span></code></a>, <code class="xref py py-obj docutils literal notranslate"><span class="pre">optional</span></code></span></dt><dd><p>File type: ‘hrtf’ or ‘dtf’.</p>
+</dd>
+</dl>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><dl class="simple">
+<dt><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#dict" title="(in Python v3.15)"><code class="docutils literal notranslate"><span class="pre">dict</span></code></a> or <a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">Path</span></code></a></dt><dd><p>For ‘pyfar’ / ‘numpy’: dict of in-memory objects.
+For ‘sofa’ / ‘hdf5’ / ‘raw’: Path to file on disk.</p>
+</dd>
+</dl>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom.AriDataset.name">
+<span class="sig-name descname"><span class="pre">name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'ari'</span></span><a class="headerlink" href="#irdl.datasets.sonicom.AriDataset.name" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom.CipicDataset">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">irdl.datasets.sonicom.</span></span><span class="sig-name descname"><span class="pre">CipicDataset</span></span><a class="headerlink" href="#irdl.datasets.sonicom.CipicDataset" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <a class="reference internal" href="#irdl.datasets.sonicom.SonicomBaseDataset" title="irdl.datasets.sonicom.SonicomBaseDataset"><code class="xref py py-class docutils literal notranslate"><span class="pre">SonicomBaseDataset</span></code></a>, <a class="reference internal" href="irdl.base.html#irdl.base.BaseDataset" title="irdl.base.BaseDataset"><code class="xref py py-class docutils literal notranslate"><span class="pre">BaseDataset</span></code></a></p>
+<p>Download the CIPIC dataset from SONICOM.</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom.CipicDataset._category">
+<span class="sig-name descname"><span class="pre">_category</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'head-related_impulse_responses'</span></span><a class="headerlink" href="#irdl.datasets.sonicom.CipicDataset._category" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom.CipicDataset._source_filename">
+<span class="sig-name descname"><span class="pre">_source_filename</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">dataset_kwargs</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span></span><a class="headerlink" href="#irdl.datasets.sonicom.CipicDataset._source_filename" title="Link to this definition">#</a></dt>
+<dd><p>Return the native SONICOM filename for the requested subject.</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom.CipicDataset._subjects">
+<span class="sig-name descname"><span class="pre">_subjects</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">frozenset({3,</span> <span class="pre">8,</span> <span class="pre">9,</span> <span class="pre">10,</span> <span class="pre">11,</span> <span class="pre">12,</span> <span class="pre">15,</span> <span class="pre">17,</span> <span class="pre">18,</span> <span class="pre">19,</span> <span class="pre">20,</span> <span class="pre">21,</span> <span class="pre">27,</span> <span class="pre">28,</span> <span class="pre">33,</span> <span class="pre">40,</span> <span class="pre">44,</span> <span class="pre">48,</span> <span class="pre">50,</span> <span class="pre">51,</span> <span class="pre">58,</span> <span class="pre">59,</span> <span class="pre">60,</span> <span class="pre">61,</span> <span class="pre">65,</span> <span class="pre">119,</span> <span class="pre">124,</span> <span class="pre">126,</span> <span class="pre">127,</span> <span class="pre">131,</span> <span class="pre">133,</span> <span class="pre">134,</span> <span class="pre">135,</span> <span class="pre">137,</span> <span class="pre">147,</span> <span class="pre">148,</span> <span class="pre">152,</span> <span class="pre">153,</span> <span class="pre">154,</span> <span class="pre">155,</span> <span class="pre">156,</span> <span class="pre">158,</span> <span class="pre">162,</span> <span class="pre">163,</span> <span class="pre">165})</span></span><a class="headerlink" href="#irdl.datasets.sonicom.CipicDataset._subjects" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom.CipicDataset._validate_params">
+<span class="sig-name descname"><span class="pre">_validate_params</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">dataset_kwargs</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span></span><a class="headerlink" href="#irdl.datasets.sonicom.CipicDataset._validate_params" title="Link to this definition">#</a></dt>
+<dd><p>Validate the CIPIC subject identifier.</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom.CipicDataset.doi">
+<span class="sig-name descname"><span class="pre">doi</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'10.1109/ASPAA.2001.969552'</span></span><a class="headerlink" href="#irdl.datasets.sonicom.CipicDataset.doi" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom.CipicDataset.get">
+<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">get</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">subject</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><span class="pre">int</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">3</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cache_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><span class="pre">Path</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">export_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><span class="pre">Path</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">output_format</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'pyfar'</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#dict" title="(in Python v3.15)"><span class="pre">dict</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><span class="pre">Path</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span></span><a class="headerlink" href="#irdl.datasets.sonicom.CipicDataset.get" title="Link to this definition">#</a></dt>
+<dd><p>Download the CIPIC dataset from SONICOM.</p>
+<p>DOI: <a class="reference external" href="https://doi.org/10.1109/ASPAA.2001.969552">https://doi.org/10.1109/ASPAA.2001.969552</a></p>
+<dl class="field-list">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><dl>
+<dt><strong>cache_dir</strong><span class="classifier"><a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">pathlib.Path</span></code></a> or <a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="docutils literal notranslate"><span class="pre">str</span></code></a> or <a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="docutils literal notranslate"><span class="pre">None</span></code></a>, <code class="xref py py-obj docutils literal notranslate"><span class="pre">optional</span></code></span></dt><dd><p>Cache directory. Default is None, which uses the OS user cache directory
+or the <cite>IRDL_CACHE_DIR</cite> environment variable if set.</p>
+</dd>
+<dt><strong>export_dir</strong><span class="classifier"><a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">pathlib.Path</span></code></a> or <a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="docutils literal notranslate"><span class="pre">str</span></code></a> or <a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="docutils literal notranslate"><span class="pre">None</span></code></a>, <code class="xref py py-obj docutils literal notranslate"><span class="pre">optional</span></code></span></dt><dd><p>Export directory. Default is None, which keeps output in &lt;cache_dir/CIPIC/output/&gt;.
+If specified, output is exported to &lt;export_dir/CIPIC/&gt;.</p>
+</dd>
+<dt><strong>output_format</strong><span class="classifier"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="docutils literal notranslate"><span class="pre">str</span></code></a>, <code class="xref py py-obj docutils literal notranslate"><span class="pre">optional</span></code></span></dt><dd><p>Output format. One of ‘pyfar’, ‘numpy’, ‘hdf5’, ‘sofa’, or ‘raw’.</p>
+</dd>
+<dt><strong>subject</strong><span class="classifier"><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><code class="docutils literal notranslate"><span class="pre">int</span></code></a>, <code class="xref py py-obj docutils literal notranslate"><span class="pre">optional</span></code></span></dt><dd><p>CIPIC subject identifier.</p>
+</dd>
+</dl>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><dl class="simple">
+<dt><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#dict" title="(in Python v3.15)"><code class="docutils literal notranslate"><span class="pre">dict</span></code></a> or <a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">Path</span></code></a></dt><dd><p>For ‘pyfar’ / ‘numpy’: dict of in-memory objects.
+For ‘sofa’ / ‘hdf5’ / ‘raw’: Path to file on disk.</p>
+</dd>
+</dl>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom.CipicDataset.name">
+<span class="sig-name descname"><span class="pre">name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'cipic'</span></span><a class="headerlink" href="#irdl.datasets.sonicom.CipicDataset.name" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom.CipicDataset.sonicom_database_id">
+<span class="sig-name descname"><span class="pre">sonicom_database_id</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><span class="pre">int</span></a></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">72</span></span><a class="headerlink" href="#irdl.datasets.sonicom.CipicDataset.sonicom_database_id" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom.SadieDataset">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">irdl.datasets.sonicom.</span></span><span class="sig-name descname"><span class="pre">SadieDataset</span></span><a class="headerlink" href="#irdl.datasets.sonicom.SadieDataset" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <a class="reference internal" href="#irdl.datasets.sonicom.SonicomBaseDataset" title="irdl.datasets.sonicom.SonicomBaseDataset"><code class="xref py py-class docutils literal notranslate"><span class="pre">SonicomBaseDataset</span></code></a>, <a class="reference internal" href="irdl.base.html#irdl.base.BaseDataset" title="irdl.base.BaseDataset"><code class="xref py py-class docutils literal notranslate"><span class="pre">BaseDataset</span></code></a></p>
+<p>Download the Spatial Audio for Domestic Interactive Entertainment (SADIE II) dataset
+from SONICOM.</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom.SadieDataset._category">
+<span class="sig-name descname"><span class="pre">_category</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'head-related_impulse_responses'</span></span><a class="headerlink" href="#irdl.datasets.sonicom.SadieDataset._category" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom.SadieDataset._source_filename">
+<span class="sig-name descname"><span class="pre">_source_filename</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">dataset_kwargs</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span></span><a class="headerlink" href="#irdl.datasets.sonicom.SadieDataset._source_filename" title="Link to this definition">#</a></dt>
+<dd><p>Return the native SONICOM filename for the requested subject.</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom.SadieDataset._subjects">
+<span class="sig-name descname"><span class="pre">_subjects</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">frozenset({'D1',</span> <span class="pre">'D2',</span> <span class="pre">'H10',</span> <span class="pre">'H11',</span> <span class="pre">'H12',</span> <span class="pre">'H13',</span> <span class="pre">'H14',</span> <span class="pre">'H15',</span> <span class="pre">'H16',</span> <span class="pre">'H17',</span> <span class="pre">'H18',</span> <span class="pre">'H19',</span> <span class="pre">'H20',</span> <span class="pre">'H3',</span> <span class="pre">'H4',</span> <span class="pre">'H5',</span> <span class="pre">'H6',</span> <span class="pre">'H7',</span> <span class="pre">'H8',</span> <span class="pre">'H9'})</span></span><a class="headerlink" href="#irdl.datasets.sonicom.SadieDataset._subjects" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom.SadieDataset._validate_params">
+<span class="sig-name descname"><span class="pre">_validate_params</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">dataset_kwargs</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span></span><a class="headerlink" href="#irdl.datasets.sonicom.SadieDataset._validate_params" title="Link to this definition">#</a></dt>
+<dd><p>Validate the SADIE II listener or dummy-head identifier.</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom.SadieDataset.doi">
+<span class="sig-name descname"><span class="pre">doi</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'10.3390/app8112029'</span></span><a class="headerlink" href="#irdl.datasets.sonicom.SadieDataset.doi" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom.SadieDataset.get">
+<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">get</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">subject</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'H3'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cache_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><span class="pre">Path</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">export_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><span class="pre">Path</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">output_format</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'pyfar'</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#dict" title="(in Python v3.15)"><span class="pre">dict</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><span class="pre">Path</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span></span><a class="headerlink" href="#irdl.datasets.sonicom.SadieDataset.get" title="Link to this definition">#</a></dt>
+<dd><p>Download the Spatial Audio for Domestic Interactive Entertainment (SADIE II) dataset from SONICOM.</p>
+<p>DOI: <a class="reference external" href="https://doi.org/10.3390/app8112029">https://doi.org/10.3390/app8112029</a></p>
+<dl class="field-list">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><dl>
+<dt><strong>cache_dir</strong><span class="classifier"><a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">pathlib.Path</span></code></a> or <a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="docutils literal notranslate"><span class="pre">str</span></code></a> or <a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="docutils literal notranslate"><span class="pre">None</span></code></a>, <code class="xref py py-obj docutils literal notranslate"><span class="pre">optional</span></code></span></dt><dd><p>Cache directory. Default is None, which uses the OS user cache directory
+or the <cite>IRDL_CACHE_DIR</cite> environment variable if set.</p>
+</dd>
+<dt><strong>export_dir</strong><span class="classifier"><a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">pathlib.Path</span></code></a> or <a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="docutils literal notranslate"><span class="pre">str</span></code></a> or <a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="docutils literal notranslate"><span class="pre">None</span></code></a>, <code class="xref py py-obj docutils literal notranslate"><span class="pre">optional</span></code></span></dt><dd><p>Export directory. Default is None, which keeps output in &lt;cache_dir/SADIE/output/&gt;.
+If specified, output is exported to &lt;export_dir/SADIE/&gt;.</p>
+</dd>
+<dt><strong>output_format</strong><span class="classifier"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="docutils literal notranslate"><span class="pre">str</span></code></a>, <code class="xref py py-obj docutils literal notranslate"><span class="pre">optional</span></code></span></dt><dd><p>Output format. One of ‘pyfar’, ‘numpy’, ‘hdf5’, ‘sofa’, or ‘raw’.</p>
+</dd>
+<dt><strong>subject</strong><span class="classifier"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="docutils literal notranslate"><span class="pre">str</span></code></a>, <code class="xref py py-obj docutils literal notranslate"><span class="pre">optional</span></code></span></dt><dd><p>SADIE II listener or dummy-head identifier. One of ‘D1’, ‘D2’,
+or ‘H3’ through ‘H20’.</p>
+</dd>
+</dl>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><dl class="simple">
+<dt><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#dict" title="(in Python v3.15)"><code class="docutils literal notranslate"><span class="pre">dict</span></code></a> or <a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="pre">Path</span></code></a></dt><dd><p>For ‘pyfar’ / ‘numpy’: dict of in-memory objects.
+For ‘sofa’ / ‘hdf5’ / ‘raw’: Path to file on disk.</p>
+</dd>
+</dl>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom.SadieDataset.name">
+<span class="sig-name descname"><span class="pre">name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'sadie'</span></span><a class="headerlink" href="#irdl.datasets.sonicom.SadieDataset.name" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom.SadieDataset.sonicom_database_id">
+<span class="sig-name descname"><span class="pre">sonicom_database_id</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><span class="pre">int</span></a></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">92</span></span><a class="headerlink" href="#irdl.datasets.sonicom.SadieDataset.sonicom_database_id" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom.SonicomBaseDataset">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">irdl.datasets.sonicom.</span></span><span class="sig-name descname"><span class="pre">SonicomBaseDataset</span></span><a class="headerlink" href="#irdl.datasets.sonicom.SonicomBaseDataset" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/builtins/functions.html#object" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></a></p>
+<p>Resolve SONICOM SOFA URLs dynamically while pinning checked-in digests.</p>
+<dl class="py method">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom.SonicomBaseDataset._direct_sofa">
+<span class="sig-name descname"><span class="pre">_direct_sofa</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">source_filename</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple" title="(in Python v3.15)"><span class="pre">tuple</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple" title="(in Python v3.15)"><span class="pre">tuple</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple" title="(in Python v3.15)"><span class="pre">tuple</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#irdl.datasets.sonicom.SonicomBaseDataset._direct_sofa" title="Link to this definition">#</a></dt>
+<dd><p>Resolve a SONICOM SOFA artifact and its optional pinned digest.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom.SonicomBaseDataset._download">
+<span class="sig-name descname"><span class="pre">_download</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">provider_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><span class="pre">Path</span></a></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">dataset_kwargs</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><span class="pre">Path</span></a></span></span><a class="headerlink" href="#irdl.datasets.sonicom.SonicomBaseDataset._download" title="Link to this definition">#</a></dt>
+<dd><p>Download the requested native SOFA file from SONICOM.</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom.SonicomBaseDataset.sonicom_database_id">
+<span class="sig-name descname"><span class="pre">sonicom_database_id</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><span class="pre">int</span></a></span><a class="headerlink" href="#irdl.datasets.sonicom.SonicomBaseDataset.sonicom_database_id" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="irdl.datasets.sonicom._sonicom_manifest">
+<span class="sig-prename descclassname"><span class="pre">irdl.datasets.sonicom.</span></span><span class="sig-name descname"><span class="pre">_sonicom_manifest</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">database_id</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><span class="pre">int</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#dict" title="(in Python v3.15)"><span class="pre">dict</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#irdl.datasets.sonicom._sonicom_manifest" title="Link to this definition">#</a></dt>
+<dd><p>Return the current SONICOM filename-to-URL manifest for one database.</p>
+</dd></dl>
+
+</section>
+
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="irdl.datasets.ista.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title"><code class="docutils literal notranslate"><span class="pre">ista</span></code></p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="irdl.datasets.uec.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title"><code class="docutils literal notranslate"><span class="pre">uec</span></code></p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom.AriDataset"><code class="docutils literal notranslate"><span class="pre">AriDataset</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom.AriDataset._category"><code class="docutils literal notranslate"><span class="pre">AriDataset._category</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom.AriDataset._database_ids"><code class="docutils literal notranslate"><span class="pre">AriDataset._database_ids</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom.AriDataset._direct_sofa"><code class="docutils literal notranslate"><span class="pre">AriDataset._direct_sofa()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom.AriDataset._source_filename"><code class="docutils literal notranslate"><span class="pre">AriDataset._source_filename()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom.AriDataset._subjects"><code class="docutils literal notranslate"><span class="pre">AriDataset._subjects</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom.AriDataset._validate_params"><code class="docutils literal notranslate"><span class="pre">AriDataset._validate_params()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom.AriDataset.doi"><code class="docutils literal notranslate"><span class="pre">AriDataset.doi</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom.AriDataset.get"><code class="docutils literal notranslate"><span class="pre">AriDataset.get()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom.AriDataset.name"><code class="docutils literal notranslate"><span class="pre">AriDataset.name</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom.CipicDataset"><code class="docutils literal notranslate"><span class="pre">CipicDataset</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom.CipicDataset._category"><code class="docutils literal notranslate"><span class="pre">CipicDataset._category</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom.CipicDataset._source_filename"><code class="docutils literal notranslate"><span class="pre">CipicDataset._source_filename()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom.CipicDataset._subjects"><code class="docutils literal notranslate"><span class="pre">CipicDataset._subjects</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom.CipicDataset._validate_params"><code class="docutils literal notranslate"><span class="pre">CipicDataset._validate_params()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom.CipicDataset.doi"><code class="docutils literal notranslate"><span class="pre">CipicDataset.doi</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom.CipicDataset.get"><code class="docutils literal notranslate"><span class="pre">CipicDataset.get()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom.CipicDataset.name"><code class="docutils literal notranslate"><span class="pre">CipicDataset.name</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom.CipicDataset.sonicom_database_id"><code class="docutils literal notranslate"><span class="pre">CipicDataset.sonicom_database_id</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom.SadieDataset"><code class="docutils literal notranslate"><span class="pre">SadieDataset</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom.SadieDataset._category"><code class="docutils literal notranslate"><span class="pre">SadieDataset._category</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom.SadieDataset._source_filename"><code class="docutils literal notranslate"><span class="pre">SadieDataset._source_filename()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom.SadieDataset._subjects"><code class="docutils literal notranslate"><span class="pre">SadieDataset._subjects</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom.SadieDataset._validate_params"><code class="docutils literal notranslate"><span class="pre">SadieDataset._validate_params()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom.SadieDataset.doi"><code class="docutils literal notranslate"><span class="pre">SadieDataset.doi</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom.SadieDataset.get"><code class="docutils literal notranslate"><span class="pre">SadieDataset.get()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom.SadieDataset.name"><code class="docutils literal notranslate"><span class="pre">SadieDataset.name</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom.SadieDataset.sonicom_database_id"><code class="docutils literal notranslate"><span class="pre">SadieDataset.sonicom_database_id</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom.SonicomBaseDataset"><code class="docutils literal notranslate"><span class="pre">SonicomBaseDataset</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom.SonicomBaseDataset._direct_sofa"><code class="docutils literal notranslate"><span class="pre">SonicomBaseDataset._direct_sofa()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom.SonicomBaseDataset._download"><code class="docutils literal notranslate"><span class="pre">SonicomBaseDataset._download()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom.SonicomBaseDataset.sonicom_database_id"><code class="docutils literal notranslate"><span class="pre">SonicomBaseDataset.sonicom_database_id</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#irdl.datasets.sonicom._sonicom_manifest"><code class="docutils literal notranslate"><span class="pre">_sonicom_manifest()</span></code></a></li>
+</ul>
+  </nav></div>
+
+  <div class="sidebar-secondary-item">
+
+  <div class="tocsection sourcelink">
+    <a href="../_sources/_autosummary/irdl.datasets.sonicom.rst.txt">
+      <i class="fa-solid fa-file-lines"></i> Show Source
+    </a>
+  </div>
+</div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2025-2026, Art J. R. Pelling.
+      <br/>
+    
+  </p>
+</div>
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    <br/>
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.21.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

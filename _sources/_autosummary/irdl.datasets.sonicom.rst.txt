@@ -1,0 +1,4 @@
+﻿``sonicom``
+=====================
+
+.. automodule:: irdl.datasets.sonicom

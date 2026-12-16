@@ -1,0 +1,11 @@
+``MirdDataset``
+===============
+
+.. currentmodule:: irdl
+
+.. include:: ../../datasets/mird.rst
+
+.. autoclass:: MirdDataset
+   :members:
+   :undoc-members: false
+   :show-inheritance:

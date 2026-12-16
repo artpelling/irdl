@@ -1,0 +1,9 @@
+``CipicDataset``
+================
+
+.. currentmodule:: irdl
+
+.. autoclass:: CipicDataset
+   :members:
+   :undoc-members: false
+   :show-inheritance:

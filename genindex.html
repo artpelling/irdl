@@ -1,0 +1,1641 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Index &#8212; irdl  documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=cb8930eaaf36d9849b67"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67" />
+
+    <script src="_static/documentation_options.js?v=5929fcd5"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=30646c52"></script>
+    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'genindex';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="#" />
+    <link rel="search" title="Search" href="search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="1.0.0b6" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">irdl</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div>
+        </div>
+      
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/artpelling/irdl" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://pypi.org/project/irdl" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><img src="_static/pypi.svg" class="icon-link-image" alt="PyPI"/></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+      <div class="sidebar-header-items__center">
+        
+          
+            <div class="navbar-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+          
+        
+      </div>
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/artpelling/irdl" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://pypi.org/project/irdl" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><img src="_static/pypi.svg" class="icon-link-image" alt="PyPI"/></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  <div class="sidebar-primary-items__start sidebar-primary__section">
+    
+      <div class="sidebar-primary-item">
+
+<nav class="bd-docs-nav bd-links"
+     aria-label="Section Navigation">
+  <div class="bd-toc-item navbar-nav"><ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="index.html">Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="getting_started.html">Getting started</a></li>
+<li class="toctree-l1"><a class="reference internal" href="installation.html">Installation</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="datasets/index.html">Datasets</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="_generated/datasets/room_impulse_responses.html">Room Impulse Responses</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="_generated/datasets/bras_rs8_dataset.html"><code class="docutils literal notranslate"><span class="pre">BrasRs8Dataset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="_generated/datasets/dechorate_dataset.html"><code class="docutils literal notranslate"><span class="pre">DechorateDataset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="_generated/datasets/meshgrid3d_dataset.html"><code class="docutils literal notranslate"><span class="pre">Meshgrid3dDataset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="_generated/datasets/miracle_dataset.html"><code class="docutils literal notranslate"><span class="pre">MiracleDataset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="_generated/datasets/mird_dataset.html"><code class="docutils literal notranslate"><span class="pre">MirdDataset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="_generated/datasets/mrtd_dataset.html"><code class="docutils literal notranslate"><span class="pre">MrtdDataset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="_generated/datasets/myriad_dataset.html"><code class="docutils literal notranslate"><span class="pre">MyriadDataset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="_generated/datasets/sriracha_dataset.html"><code class="docutils literal notranslate"><span class="pre">SrirachaDataset</span></code></a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="_generated/datasets/head-related_impulse_responses.html">Head-Related Impulse Responses</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="_generated/datasets/ari_dataset.html"><code class="docutils literal notranslate"><span class="pre">AriDataset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="_generated/datasets/cipic_dataset.html"><code class="docutils literal notranslate"><span class="pre">CipicDataset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="_generated/datasets/fabian_dataset.html"><code class="docutils literal notranslate"><span class="pre">FabianDataset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="_generated/datasets/hutubs_dataset.html"><code class="docutils literal notranslate"><span class="pre">HutubsDataset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="_generated/datasets/sadie_dataset.html"><code class="docutils literal notranslate"><span class="pre">SadieDataset</span></code></a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="reference/index.html">Reference</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="reference/python_api.html">Python API</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="_autosummary/irdl.base.html"><code class="docutils literal notranslate"><span class="pre">base</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="_autosummary/irdl.config.html"><code class="docutils literal notranslate"><span class="pre">config</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="_autosummary/irdl.datasets.aalto.html"><code class="docutils literal notranslate"><span class="pre">aalto</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="_autosummary/irdl.datasets.akt.html"><code class="docutils literal notranslate"><span class="pre">akt</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="_autosummary/irdl.datasets.barilan.html"><code class="docutils literal notranslate"><span class="pre">barilan</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="_autosummary/irdl.datasets.esat.html"><code class="docutils literal notranslate"><span class="pre">esat</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="_autosummary/irdl.datasets.iks.html"><code class="docutils literal notranslate"><span class="pre">iks</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="_autosummary/irdl.datasets.ista.html"><code class="docutils literal notranslate"><span class="pre">ista</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="_autosummary/irdl.datasets.sonicom.html"><code class="docutils literal notranslate"><span class="pre">sonicom</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="_autosummary/irdl.datasets.uec.html"><code class="docutils literal notranslate"><span class="pre">uec</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="_autosummary/irdl.cli.html"><code class="docutils literal notranslate"><span class="pre">cli</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="_autosummary/irdl.downloader.html"><code class="docutils literal notranslate"><span class="pre">downloader</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="_autosummary/irdl.logging.html"><code class="docutils literal notranslate"><span class="pre">logging</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="_autosummary/irdl.repositories.html"><code class="docutils literal notranslate"><span class="pre">repositories</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="_autosummary/irdl.utils.html"><code class="docutils literal notranslate"><span class="pre">utils</span></code></a></li>
+</ul>
+</details></li>
+<li class="toctree-l2"><a class="reference internal" href="reference/cli.html">Command Line Interface</a></li>
+
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="contributor-guide/index.html">Contributor Guide</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="contributor-guide/processing_flow.html">Processing flow</a></li>
+<li class="toctree-l2"><a class="reference internal" href="contributor-guide/adding_dataset.html">Adding a new Dataset</a></li>
+</ul>
+</details></li>
+</ul>
+</div>
+</nav></div>
+    
+  </div>
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none"></div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+
+<h1 id="index">Index</h1>
+
+<div class="genindex-jumpbox">
+ <a href="#_"><strong>_</strong></a>
+ | <a href="#A"><strong>A</strong></a>
+ | <a href="#B"><strong>B</strong></a>
+ | <a href="#C"><strong>C</strong></a>
+ | <a href="#D"><strong>D</strong></a>
+ | <a href="#E"><strong>E</strong></a>
+ | <a href="#F"><strong>F</strong></a>
+ | <a href="#G"><strong>G</strong></a>
+ | <a href="#H"><strong>H</strong></a>
+ | <a href="#I"><strong>I</strong></a>
+ | <a href="#L"><strong>L</strong></a>
+ | <a href="#M"><strong>M</strong></a>
+ | <a href="#N"><strong>N</strong></a>
+ | <a href="#P"><strong>P</strong></a>
+ | <a href="#R"><strong>R</strong></a>
+ | <a href="#S"><strong>S</strong></a>
+ | <a href="#T"><strong>T</strong></a>
+ | <a href="#U"><strong>U</strong></a>
+ 
+</div>
+<h2 id="_">_</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="_autosummary/irdl.cli.html#irdl.cli._active_dataset_names">_active_dataset_names() (in module irdl.cli)</a>
+</li>
+      <li><a href="_autosummary/irdl.datasets.esat.html#irdl.datasets.esat.MyriadDataset._ARRAY_GROUPS">_ARRAY_GROUPS (irdl.datasets.esat.MyriadDataset attribute)</a>
+
+      <ul>
+        <li><a href="_generated/datasets/myriad_dataset.html#irdl.MyriadDataset._ARRAY_GROUPS">(irdl.MyriadDataset attribute)</a>
+</li>
+      </ul></li>
+      <li><a href="_autosummary/irdl.utils.html#irdl.utils._atomic_write">_atomic_write() (in module irdl.utils)</a>
+</li>
+      <li><a href="_autosummary/irdl.config.html#irdl.config._batch_budget">_batch_budget() (in module irdl.config)</a>
+</li>
+      <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.IstaBaseDataset._canonical_array">_canonical_array() (irdl.datasets.ista.IstaBaseDataset static method)</a>
+</li>
+      <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.IstaBaseDataset._canonical_shape">_canonical_shape() (irdl.datasets.ista.IstaBaseDataset static method)</a>
+</li>
+      <li><a href="_generated/datasets/ari_dataset.html#irdl.AriDataset._category">_category (irdl.AriDataset attribute)</a>
+
+      <ul>
+        <li><a href="_generated/datasets/bras_rs8_dataset.html#irdl.BrasRs8Dataset._category">(irdl.BrasRs8Dataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/cipic_dataset.html#irdl.CipicDataset._category">(irdl.CipicDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.aalto.html#irdl.datasets.aalto.MrtdDataset._category">(irdl.datasets.aalto.MrtdDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.BrasRs8Dataset._category">(irdl.datasets.akt.BrasRs8Dataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.FabianDataset._category">(irdl.datasets.akt.FabianDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.HutubsDataset._category">(irdl.datasets.akt.HutubsDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.barilan.html#irdl.datasets.barilan.DechorateDataset._category">(irdl.datasets.barilan.DechorateDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.esat.html#irdl.datasets.esat.MyriadDataset._category">(irdl.datasets.esat.MyriadDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.iks.html#irdl.datasets.iks.MirdDataset._category">(irdl.datasets.iks.MirdDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.MiracleDataset._category">(irdl.datasets.ista.MiracleDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.SrirachaDataset._category">(irdl.datasets.ista.SrirachaDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom.AriDataset._category">(irdl.datasets.sonicom.AriDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom.CipicDataset._category">(irdl.datasets.sonicom.CipicDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom.SadieDataset._category">(irdl.datasets.sonicom.SadieDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.uec.html#irdl.datasets.uec.Meshgrid3dDataset._category">(irdl.datasets.uec.Meshgrid3dDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/dechorate_dataset.html#irdl.DechorateDataset._category">(irdl.DechorateDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/fabian_dataset.html#irdl.FabianDataset._category">(irdl.FabianDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/hutubs_dataset.html#irdl.HutubsDataset._category">(irdl.HutubsDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/meshgrid3d_dataset.html#irdl.Meshgrid3dDataset._category">(irdl.Meshgrid3dDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/miracle_dataset.html#irdl.MiracleDataset._category">(irdl.MiracleDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/mird_dataset.html#irdl.MirdDataset._category">(irdl.MirdDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/mrtd_dataset.html#irdl.MrtdDataset._category">(irdl.MrtdDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/myriad_dataset.html#irdl.MyriadDataset._category">(irdl.MyriadDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/sadie_dataset.html#irdl.SadieDataset._category">(irdl.SadieDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/sriracha_dataset.html#irdl.SrirachaDataset._category">(irdl.SrirachaDataset attribute)</a>
+</li>
+      </ul></li>
+      <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.SrirachaDataset._check_sriracha_values">_check_sriracha_values() (irdl.datasets.ista.SrirachaDataset method)</a>
+
+      <ul>
+        <li><a href="_generated/datasets/sriracha_dataset.html#irdl.SrirachaDataset._check_sriracha_values">(irdl.SrirachaDataset method)</a>
+</li>
+      </ul></li>
+      <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista._chunk_slices">_chunk_slices() (in module irdl.datasets.ista)</a>
+</li>
+      <li><a href="_autosummary/irdl.datasets.uec.html#irdl.datasets.uec.Meshgrid3dDataset._compare">_compare() (irdl.datasets.uec.Meshgrid3dDataset static method)</a>
+
+      <ul>
+        <li><a href="_generated/datasets/meshgrid3d_dataset.html#irdl.Meshgrid3dDataset._compare">(irdl.Meshgrid3dDataset static method)</a>
+</li>
+      </ul></li>
+      <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.IstaBaseDataset._create_default_variables">_create_default_variables() (irdl.datasets.ista.IstaBaseDataset method)</a>
+</li>
+      <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.MiracleDataset._create_room_variables">_create_room_variables() (irdl.datasets.ista.MiracleDataset method)</a>
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.SrirachaDataset._create_room_variables">(irdl.datasets.ista.SrirachaDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/miracle_dataset.html#irdl.MiracleDataset._create_room_variables">(irdl.MiracleDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/sriracha_dataset.html#irdl.SrirachaDataset._create_room_variables">(irdl.SrirachaDataset method)</a>
+</li>
+      </ul></li>
+      <li><a href="_autosummary/irdl.datasets.uec.html#irdl.datasets.uec.Meshgrid3dDataset._create_skeleton">_create_skeleton() (irdl.datasets.uec.Meshgrid3dDataset method)</a>
+
+      <ul>
+        <li><a href="_generated/datasets/meshgrid3d_dataset.html#irdl.Meshgrid3dDataset._create_skeleton">(irdl.Meshgrid3dDataset method)</a>
+</li>
+      </ul></li>
+      <li><a href="_generated/datasets/ari_dataset.html#irdl.AriDataset._database_ids">_database_ids (irdl.AriDataset attribute)</a>
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom.AriDataset._database_ids">(irdl.datasets.sonicom.AriDataset attribute)</a>
+</li>
+      </ul></li>
+      <li><a href="_generated/datasets/ari_dataset.html#irdl.AriDataset._direct_sofa">_direct_sofa() (irdl.AriDataset method)</a>
+
+      <ul>
+        <li><a href="_autosummary/irdl.base.html#irdl.base.BaseDataset._direct_sofa">(irdl.base.BaseDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.FabianDataset._direct_sofa">(irdl.datasets.akt.FabianDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.IstaBaseDataset._direct_sofa">(irdl.datasets.ista.IstaBaseDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom.AriDataset._direct_sofa">(irdl.datasets.sonicom.AriDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom.SonicomBaseDataset._direct_sofa">(irdl.datasets.sonicom.SonicomBaseDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/fabian_dataset.html#irdl.FabianDataset._direct_sofa">(irdl.FabianDataset method)</a>
+</li>
+      </ul></li>
+      <li><a href="_autosummary/irdl.cli.html#irdl.cli._display_dataset">_display_dataset() (in module irdl.cli)</a>
+</li>
+      <li><a href="_autosummary/irdl.datasets.iks.html#irdl.datasets.iks.MirdDataset._distances">_distances (irdl.datasets.iks.MirdDataset attribute)</a>
+
+      <ul>
+        <li><a href="_generated/datasets/mird_dataset.html#irdl.MirdDataset._distances">(irdl.MirdDataset attribute)</a>
+</li>
+      </ul></li>
+      <li><a href="_autosummary/irdl.base.html#irdl.base.BaseDataset._download">_download() (irdl.base.BaseDataset method)</a>
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.aalto.html#irdl.datasets.aalto.MrtdDataset._download">(irdl.datasets.aalto.MrtdDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.AKTZipBaseDataset._download">(irdl.datasets.akt.AKTZipBaseDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.FabianDataset._download">(irdl.datasets.akt.FabianDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.HutubsDataset._download">(irdl.datasets.akt.HutubsDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.barilan.html#irdl.datasets.barilan.DechorateDataset._download">(irdl.datasets.barilan.DechorateDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.esat.html#irdl.datasets.esat.MyriadDataset._download">(irdl.datasets.esat.MyriadDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.iks.html#irdl.datasets.iks.MirdDataset._download">(irdl.datasets.iks.MirdDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.MiracleDataset._download">(irdl.datasets.ista.MiracleDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.SrirachaDataset._download">(irdl.datasets.ista.SrirachaDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom.SonicomBaseDataset._download">(irdl.datasets.sonicom.SonicomBaseDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.uec.html#irdl.datasets.uec.Meshgrid3dDataset._download">(irdl.datasets.uec.Meshgrid3dDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/dechorate_dataset.html#irdl.DechorateDataset._download">(irdl.DechorateDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/fabian_dataset.html#irdl.FabianDataset._download">(irdl.FabianDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/hutubs_dataset.html#irdl.HutubsDataset._download">(irdl.HutubsDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/meshgrid3d_dataset.html#irdl.Meshgrid3dDataset._download">(irdl.Meshgrid3dDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/miracle_dataset.html#irdl.MiracleDataset._download">(irdl.MiracleDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/mird_dataset.html#irdl.MirdDataset._download">(irdl.MirdDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/mrtd_dataset.html#irdl.MrtdDataset._download">(irdl.MrtdDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/myriad_dataset.html#irdl.MyriadDataset._download">(irdl.MyriadDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/sriracha_dataset.html#irdl.SrirachaDataset._download">(irdl.SrirachaDataset method)</a>
+</li>
+      </ul></li>
+      <li><a href="_autosummary/irdl.base.html#irdl.base.BaseDataset._download_direct_sofa">_download_direct_sofa() (irdl.base.BaseDataset method)</a>
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.IstaBaseDataset._download_direct_sofa">(irdl.datasets.ista.IstaBaseDataset method)</a>
+</li>
+      </ul></li>
+      <li><a href="_autosummary/irdl.datasets.iks.html#irdl.datasets.iks.MirdDataset._download_root">_download_root (irdl.datasets.iks.MirdDataset attribute)</a>
+
+      <ul>
+        <li><a href="_generated/datasets/mird_dataset.html#irdl.MirdDataset._download_root">(irdl.MirdDataset attribute)</a>
+</li>
+      </ul></li>
+      <li><a href="_autosummary/irdl.datasets.aalto.html#irdl.datasets.aalto.MrtdDataset._environments">_environments (irdl.datasets.aalto.MrtdDataset attribute)</a>
+
+      <ul>
+        <li><a href="_generated/datasets/mrtd_dataset.html#irdl.MrtdDataset._environments">(irdl.MrtdDataset attribute)</a>
+</li>
+      </ul></li>
+      <li><a href="_autosummary/irdl.base.html#irdl.base.BaseDataset._export_raw">_export_raw() (irdl.base.BaseDataset method)</a>
+</li>
+      <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.MiracleDataset._extract_split">_extract_split() (irdl.datasets.ista.MiracleDataset method)</a>
+
+      <ul>
+        <li><a href="_generated/datasets/miracle_dataset.html#irdl.MiracleDataset._extract_split">(irdl.MiracleDataset method)</a>
+</li>
+      </ul></li>
+      <li><a href="_autosummary/irdl.downloader.html#irdl.downloader._fetch">_fetch() (in module irdl.downloader)</a>
+</li>
+      <li><a href="_autosummary/irdl.repositories.html#irdl.repositories._fetch_paginated_embedded">_fetch_paginated_embedded() (in module irdl.repositories)</a>
+</li>
+      <li><a href="_autosummary/irdl.utils.html#irdl.utils._fits_in_memory">_fits_in_memory() (in module irdl.utils)</a>
+</li>
+      <li><a href="_autosummary/irdl.cli.html#irdl.cli._format_cli_item">_format_cli_item() (in module irdl.cli)</a>
+</li>
+      <li><a href="_autosummary/irdl.cli.html#irdl.cli._format_cli_value">_format_cli_value() (in module irdl.cli)</a>
+</li>
+      <li><a href="_autosummary/irdl.base.html#irdl.base.DatasetCategory._generate_next_value_">_generate_next_value_() (irdl.base.DatasetCategory static method)</a>
+</li>
+      <li><a href="_autosummary/irdl.base.html#irdl.base.BaseDataset._get">_get() (irdl.base.BaseDataset method)</a>
+</li>
+      <li><a href="_autosummary/irdl.config.html#irdl.config._get_batch_bytes">_get_batch_bytes() (in module irdl.config)</a>
+</li>
+      <li><a href="_autosummary/irdl.base.html#irdl.base._get_dataset_classes">_get_dataset_classes() (in module irdl.base)</a>
+</li>
+      <li><a href="_autosummary/irdl.base.html#irdl.base.BaseDataset._get_doc_prefix">_get_doc_prefix (irdl.base.BaseDataset attribute)</a>
+</li>
+      <li><a href="_autosummary/irdl.base.html#irdl.base.BaseDataset._ingest">_ingest() (irdl.base.BaseDataset method)</a>
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.esat.html#irdl.datasets.esat.MyriadDataset._ingest">(irdl.datasets.esat.MyriadDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.iks.html#irdl.datasets.iks.MirdDataset._ingest">(irdl.datasets.iks.MirdDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.IstaBaseDataset._ingest">(irdl.datasets.ista.IstaBaseDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.SrirachaDataset._ingest">(irdl.datasets.ista.SrirachaDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.uec.html#irdl.datasets.uec.Meshgrid3dDataset._ingest">(irdl.datasets.uec.Meshgrid3dDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/meshgrid3d_dataset.html#irdl.Meshgrid3dDataset._ingest">(irdl.Meshgrid3dDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/mird_dataset.html#irdl.MirdDataset._ingest">(irdl.MirdDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/myriad_dataset.html#irdl.MyriadDataset._ingest">(irdl.MyriadDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/sriracha_dataset.html#irdl.SrirachaDataset._ingest">(irdl.SrirachaDataset method)</a>
+</li>
+      </ul></li>
+      <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.SrirachaDataset._interleave_rows">_interleave_rows() (irdl.datasets.ista.SrirachaDataset static method)</a>
+
+      <ul>
+        <li><a href="_generated/datasets/sriracha_dataset.html#irdl.SrirachaDataset._interleave_rows">(irdl.SrirachaDataset static method)</a>
+</li>
+      </ul></li>
+      <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.IstaBaseDataset._ir_check_slices">_ir_check_slices() (irdl.datasets.ista.IstaBaseDataset static method)</a>
+</li>
+      <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.IstaBaseDataset._ista_ir_chunks">_ista_ir_chunks() (irdl.datasets.ista.IstaBaseDataset static method)</a>
+</li>
+      <li><a href="_autosummary/irdl.utils.html#irdl.utils._link_or_copy">_link_or_copy() (in module irdl.utils)</a>
+</li>
+      <li><a href="_autosummary/irdl.repositories.html#irdl.repositories._make_session">_make_session() (in module irdl.repositories)</a>
+</li>
+      <li><a href="_autosummary/irdl.cli.html#irdl.cli._make_wrapper">_make_wrapper() (in module irdl.cli)</a>
+</li>
+      <li><a href="_autosummary/irdl.datasets.uec.html#irdl.datasets.uec.Meshgrid3dDataset._meshgrid_ir_chunks">_meshgrid_ir_chunks() (irdl.datasets.uec.Meshgrid3dDataset static method)</a>
+
+      <ul>
+        <li><a href="_generated/datasets/meshgrid3d_dataset.html#irdl.Meshgrid3dDataset._meshgrid_ir_chunks">(irdl.Meshgrid3dDataset static method)</a>
+</li>
+      </ul></li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="_autosummary/irdl.base.html#irdl.base.BaseDataset._output_path">_output_path() (irdl.base.BaseDataset method)</a>
+</li>
+      <li><a href="_autosummary/irdl.downloader.html#irdl.downloader._pooch_from_doi">_pooch_from_doi() (in module irdl.downloader)</a>
+</li>
+      <li><a href="_autosummary/irdl.downloader.html#irdl.downloader._pooch_from_static_registry">_pooch_from_static_registry() (in module irdl.downloader)</a>
+</li>
+      <li><a href="_autosummary/irdl.utils.html#irdl.utils._preserve_permissions">_preserve_permissions() (in module irdl.utils)</a>
+</li>
+      <li><a href="_autosummary/irdl.base.html#irdl.base.BaseDataset._process">_process() (irdl.base.BaseDataset method)</a>
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.AKTZipBaseDataset._process">(irdl.datasets.akt.AKTZipBaseDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.esat.html#irdl.datasets.esat.MyriadDataset._process">(irdl.datasets.esat.MyriadDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.iks.html#irdl.datasets.iks.MirdDataset._process">(irdl.datasets.iks.MirdDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.MiracleDataset._process">(irdl.datasets.ista.MiracleDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.SrirachaDataset._process">(irdl.datasets.ista.SrirachaDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/miracle_dataset.html#irdl.MiracleDataset._process">(irdl.MiracleDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/mird_dataset.html#irdl.MirdDataset._process">(irdl.MirdDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/myriad_dataset.html#irdl.MyriadDataset._process">(irdl.MyriadDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/sriracha_dataset.html#irdl.SrirachaDataset._process">(irdl.SrirachaDataset method)</a>
+</li>
+      </ul></li>
+      <li><a href="_autosummary/irdl.datasets.uec.html#irdl.datasets.uec.Meshgrid3dDataset._provider_info">_provider_info() (irdl.datasets.uec.Meshgrid3dDataset static method)</a>
+
+      <ul>
+        <li><a href="_generated/datasets/meshgrid3d_dataset.html#irdl.Meshgrid3dDataset._provider_info">(irdl.Meshgrid3dDataset static method)</a>
+</li>
+      </ul></li>
+      <li><a href="_autosummary/irdl.datasets.aalto.html#irdl.datasets.aalto.MrtdDataset._receivers">_receivers (irdl.datasets.aalto.MrtdDataset attribute)</a>
+
+      <ul>
+        <li><a href="_generated/datasets/mrtd_dataset.html#irdl.MrtdDataset._receivers">(irdl.MrtdDataset attribute)</a>
+</li>
+      </ul></li>
+      <li><a href="_autosummary/irdl.utils.html#irdl.utils._remove_path">_remove_path() (in module irdl.utils)</a>
+</li>
+      <li><a href="_autosummary/irdl.datasets.esat.html#irdl.datasets.esat.MyriadDataset._resolve">_resolve() (irdl.datasets.esat.MyriadDataset class method)</a>
+
+      <ul>
+        <li><a href="_generated/datasets/myriad_dataset.html#irdl.MyriadDataset._resolve">(irdl.MyriadDataset class method)</a>
+</li>
+      </ul></li>
+      <li><a href="_autosummary/irdl.repositories.html#irdl.repositories.DSpaceRepository._resolve_item">_resolve_item() (irdl.repositories.DSpaceRepository method)</a>
+</li>
+      <li><a href="_autosummary/irdl.cli.html#irdl.cli._resolve_union_type">_resolve_union_type() (in module irdl.cli)</a>
+</li>
+      <li><a href="_autosummary/irdl.datasets.barilan.html#irdl.datasets.barilan.DechorateDataset._room_codes">_room_codes (irdl.datasets.barilan.DechorateDataset attribute)</a>
+
+      <ul>
+        <li><a href="_generated/datasets/dechorate_dataset.html#irdl.DechorateDataset._room_codes">(irdl.DechorateDataset attribute)</a>
+</li>
+      </ul></li>
+      <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.SrirachaDataset._room_geometry_bitstreams">_room_geometry_bitstreams (irdl.datasets.ista.SrirachaDataset attribute)</a>
+
+      <ul>
+        <li><a href="_generated/datasets/sriracha_dataset.html#irdl.SrirachaDataset._room_geometry_bitstreams">(irdl.SrirachaDataset attribute)</a>
+</li>
+      </ul></li>
+      <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom._sonicom_manifest">_sonicom_manifest() (in module irdl.datasets.sonicom)</a>
+</li>
+      <li><a href="_generated/datasets/ari_dataset.html#irdl.AriDataset._source_filename">_source_filename() (irdl.AriDataset method)</a>
+
+      <ul>
+        <li><a href="_autosummary/irdl.base.html#irdl.base.BaseDataset._source_filename">(irdl.base.BaseDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/bras_rs8_dataset.html#irdl.BrasRs8Dataset._source_filename">(irdl.BrasRs8Dataset method)</a>
+</li>
+        <li><a href="_generated/datasets/cipic_dataset.html#irdl.CipicDataset._source_filename">(irdl.CipicDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.aalto.html#irdl.datasets.aalto.MrtdDataset._source_filename">(irdl.datasets.aalto.MrtdDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.BrasRs8Dataset._source_filename">(irdl.datasets.akt.BrasRs8Dataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.FabianDataset._source_filename">(irdl.datasets.akt.FabianDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.HutubsDataset._source_filename">(irdl.datasets.akt.HutubsDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.barilan.html#irdl.datasets.barilan.DechorateDataset._source_filename">(irdl.datasets.barilan.DechorateDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.esat.html#irdl.datasets.esat.MyriadDataset._source_filename">(irdl.datasets.esat.MyriadDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.iks.html#irdl.datasets.iks.MirdDataset._source_filename">(irdl.datasets.iks.MirdDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.IstaBaseDataset._source_filename">(irdl.datasets.ista.IstaBaseDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom.AriDataset._source_filename">(irdl.datasets.sonicom.AriDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom.CipicDataset._source_filename">(irdl.datasets.sonicom.CipicDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom.SadieDataset._source_filename">(irdl.datasets.sonicom.SadieDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.uec.html#irdl.datasets.uec.Meshgrid3dDataset._source_filename">(irdl.datasets.uec.Meshgrid3dDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/dechorate_dataset.html#irdl.DechorateDataset._source_filename">(irdl.DechorateDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/fabian_dataset.html#irdl.FabianDataset._source_filename">(irdl.FabianDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/hutubs_dataset.html#irdl.HutubsDataset._source_filename">(irdl.HutubsDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/meshgrid3d_dataset.html#irdl.Meshgrid3dDataset._source_filename">(irdl.Meshgrid3dDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/mird_dataset.html#irdl.MirdDataset._source_filename">(irdl.MirdDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/mrtd_dataset.html#irdl.MrtdDataset._source_filename">(irdl.MrtdDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/myriad_dataset.html#irdl.MyriadDataset._source_filename">(irdl.MyriadDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/sadie_dataset.html#irdl.SadieDataset._source_filename">(irdl.SadieDataset method)</a>
+</li>
+      </ul></li>
+      <li><a href="_autosummary/irdl.datasets.iks.html#irdl.datasets.iks.MirdDataset._spacings">_spacings (irdl.datasets.iks.MirdDataset attribute)</a>
+
+      <ul>
+        <li><a href="_generated/datasets/mird_dataset.html#irdl.MirdDataset._spacings">(irdl.MirdDataset attribute)</a>
+</li>
+      </ul></li>
+      <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.SrirachaDataset._split_offsets">_split_offsets (irdl.datasets.ista.SrirachaDataset attribute)</a>
+
+      <ul>
+        <li><a href="_generated/datasets/sriracha_dataset.html#irdl.SrirachaDataset._split_offsets">(irdl.SrirachaDataset attribute)</a>
+</li>
+      </ul></li>
+      <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.SrirachaDataset._split_row_slices">_split_row_slices() (irdl.datasets.ista.SrirachaDataset static method)</a>
+
+      <ul>
+        <li><a href="_generated/datasets/sriracha_dataset.html#irdl.SrirachaDataset._split_row_slices">(irdl.SrirachaDataset static method)</a>
+</li>
+      </ul></li>
+      <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.SrirachaDataset._sriracha_grid_size">_sriracha_grid_size() (irdl.datasets.ista.SrirachaDataset static method)</a>
+
+      <ul>
+        <li><a href="_generated/datasets/sriracha_dataset.html#irdl.SrirachaDataset._sriracha_grid_size">(irdl.SrirachaDataset static method)</a>
+</li>
+      </ul></li>
+      <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.SrirachaDataset._sriracha_ir_chunks">_sriracha_ir_chunks() (irdl.datasets.ista.SrirachaDataset method)</a>
+
+      <ul>
+        <li><a href="_generated/datasets/sriracha_dataset.html#irdl.SrirachaDataset._sriracha_ir_chunks">(irdl.SrirachaDataset method)</a>
+</li>
+      </ul></li>
+      <li><a href="_generated/datasets/ari_dataset.html#irdl.AriDataset._subjects">_subjects (irdl.AriDataset attribute)</a>
+
+      <ul>
+        <li><a href="_generated/datasets/cipic_dataset.html#irdl.CipicDataset._subjects">(irdl.CipicDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom.AriDataset._subjects">(irdl.datasets.sonicom.AriDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom.CipicDataset._subjects">(irdl.datasets.sonicom.CipicDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom.SadieDataset._subjects">(irdl.datasets.sonicom.SadieDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/sadie_dataset.html#irdl.SadieDataset._subjects">(irdl.SadieDataset attribute)</a>
+</li>
+      </ul></li>
+      <li><a href="_autosummary/irdl.datasets.iks.html#irdl.datasets.iks.MirdDataset._t60s">_t60s (irdl.datasets.iks.MirdDataset attribute)</a>
+
+      <ul>
+        <li><a href="_generated/datasets/mird_dataset.html#irdl.MirdDataset._t60s">(irdl.MirdDataset attribute)</a>
+</li>
+      </ul></li>
+      <li><a href="_autosummary/irdl.base.html#irdl.base.BaseDataset._to_hdf5">_to_hdf5() (irdl.base.BaseDataset method)</a>
+</li>
+      <li><a href="_autosummary/irdl.base.html#irdl.base.BaseDataset._to_numpy">_to_numpy() (irdl.base.BaseDataset method)</a>
+</li>
+      <li><a href="_autosummary/irdl.base.html#irdl.base.BaseDataset._to_output">_to_output() (irdl.base.BaseDataset method)</a>
+</li>
+      <li><a href="_autosummary/irdl.base.html#irdl.base.BaseDataset._to_pyfar">_to_pyfar() (irdl.base.BaseDataset method)</a>
+</li>
+      <li><a href="_autosummary/irdl.base.html#irdl.base.BaseDataset._to_sofa">_to_sofa() (irdl.base.BaseDataset method)</a>
+</li>
+      <li><a href="_autosummary/irdl.utils.html#irdl.utils._validate_hash_registry">_validate_hash_registry() (in module irdl.utils)</a>
+</li>
+      <li><a href="_generated/datasets/ari_dataset.html#irdl.AriDataset._validate_params">_validate_params() (irdl.AriDataset method)</a>
+
+      <ul>
+        <li><a href="_autosummary/irdl.base.html#irdl.base.BaseDataset._validate_params">(irdl.base.BaseDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/bras_rs8_dataset.html#irdl.BrasRs8Dataset._validate_params">(irdl.BrasRs8Dataset method)</a>
+</li>
+        <li><a href="_generated/datasets/cipic_dataset.html#irdl.CipicDataset._validate_params">(irdl.CipicDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.aalto.html#irdl.datasets.aalto.MrtdDataset._validate_params">(irdl.datasets.aalto.MrtdDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.BrasRs8Dataset._validate_params">(irdl.datasets.akt.BrasRs8Dataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.FabianDataset._validate_params">(irdl.datasets.akt.FabianDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.HutubsDataset._validate_params">(irdl.datasets.akt.HutubsDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.barilan.html#irdl.datasets.barilan.DechorateDataset._validate_params">(irdl.datasets.barilan.DechorateDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.esat.html#irdl.datasets.esat.MyriadDataset._validate_params">(irdl.datasets.esat.MyriadDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.iks.html#irdl.datasets.iks.MirdDataset._validate_params">(irdl.datasets.iks.MirdDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.MiracleDataset._validate_params">(irdl.datasets.ista.MiracleDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.SrirachaDataset._validate_params">(irdl.datasets.ista.SrirachaDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom.AriDataset._validate_params">(irdl.datasets.sonicom.AriDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom.CipicDataset._validate_params">(irdl.datasets.sonicom.CipicDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom.SadieDataset._validate_params">(irdl.datasets.sonicom.SadieDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.uec.html#irdl.datasets.uec.Meshgrid3dDataset._validate_params">(irdl.datasets.uec.Meshgrid3dDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/dechorate_dataset.html#irdl.DechorateDataset._validate_params">(irdl.DechorateDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/fabian_dataset.html#irdl.FabianDataset._validate_params">(irdl.FabianDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/hutubs_dataset.html#irdl.HutubsDataset._validate_params">(irdl.HutubsDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/meshgrid3d_dataset.html#irdl.Meshgrid3dDataset._validate_params">(irdl.Meshgrid3dDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/miracle_dataset.html#irdl.MiracleDataset._validate_params">(irdl.MiracleDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/mird_dataset.html#irdl.MirdDataset._validate_params">(irdl.MirdDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/mrtd_dataset.html#irdl.MrtdDataset._validate_params">(irdl.MrtdDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/myriad_dataset.html#irdl.MyriadDataset._validate_params">(irdl.MyriadDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/sadie_dataset.html#irdl.SadieDataset._validate_params">(irdl.SadieDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/sriracha_dataset.html#irdl.SrirachaDataset._validate_params">(irdl.SrirachaDataset method)</a>
+</li>
+      </ul></li>
+      <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.IstaBaseDataset._verify_payload">_verify_payload() (irdl.datasets.ista.IstaBaseDataset method)</a>
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.SrirachaDataset._verify_payload">(irdl.datasets.ista.SrirachaDataset method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.uec.html#irdl.datasets.uec.Meshgrid3dDataset._verify_payload">(irdl.datasets.uec.Meshgrid3dDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/meshgrid3d_dataset.html#irdl.Meshgrid3dDataset._verify_payload">(irdl.Meshgrid3dDataset method)</a>
+</li>
+        <li><a href="_generated/datasets/sriracha_dataset.html#irdl.SrirachaDataset._verify_payload">(irdl.SrirachaDataset method)</a>
+</li>
+      </ul></li>
+      <li><a href="_autosummary/irdl.base.html#irdl.base.BaseDataset._verify_sofa_convention">_verify_sofa_convention() (irdl.base.BaseDataset method)</a>
+</li>
+      <li><a href="_autosummary/irdl.repositories.html#irdl.repositories.DSpaceRepository._warn_on_version_mismatch">_warn_on_version_mismatch() (irdl.repositories.DSpaceRepository method)</a>
+</li>
+      <li><a href="_generated/datasets/bras_rs8_dataset.html#irdl.BrasRs8Dataset._zipfile">_zipfile (irdl.BrasRs8Dataset attribute)</a>
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.AKTZipBaseDataset._zipfile">(irdl.datasets.akt.AKTZipBaseDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.BrasRs8Dataset._zipfile">(irdl.datasets.akt.BrasRs8Dataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.FabianDataset._zipfile">(irdl.datasets.akt.FabianDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.HutubsDataset._zipfile">(irdl.datasets.akt.HutubsDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/fabian_dataset.html#irdl.FabianDataset._zipfile">(irdl.FabianDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/hutubs_dataset.html#irdl.HutubsDataset._zipfile">(irdl.HutubsDataset attribute)</a>
+</li>
+      </ul></li>
+  </ul></td>
+</tr></table>
+
+<h2 id="A">A</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.AKTZipBaseDataset">AKTZipBaseDataset (class in irdl.datasets.akt)</a>
+</li>
+      <li><a href="_autosummary/irdl.repositories.html#irdl.repositories.DSpaceRepository.api_response">api_response (irdl.repositories.DSpaceRepository property)</a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="_autosummary/irdl.cli.html#irdl.cli.app">app (in module irdl.cli)</a>
+</li>
+      <li><a href="_generated/datasets/ari_dataset.html#irdl.AriDataset">AriDataset (class in irdl)</a>
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom.AriDataset">(class in irdl.datasets.sonicom)</a>
+</li>
+      </ul></li>
+  </ul></td>
+</tr></table>
+
+<h2 id="B">B</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="_autosummary/irdl.base.html#irdl.base.BaseDataset">BaseDataset (class in irdl.base)</a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="_generated/datasets/bras_rs8_dataset.html#irdl.BrasRs8Dataset">BrasRs8Dataset (class in irdl)</a>
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.BrasRs8Dataset">(class in irdl.datasets.akt)</a>
+</li>
+      </ul></li>
+  </ul></td>
+</tr></table>
+
+<h2 id="C">C</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="_autosummary/irdl.cli.html#irdl.cli.cache_callback">cache_callback() (in module irdl.cli)</a>
+</li>
+      <li><a href="_autosummary/irdl.cli.html#irdl.cli.cache_clean_command">cache_clean_command() (in module irdl.cli)</a>
+</li>
+      <li><a href="_autosummary/irdl.cli.html#irdl.cli.cache_dir_command">cache_dir_command() (in module irdl.cli)</a>
+</li>
+      <li><a href="_autosummary/irdl.cli.html#irdl.cli.cache_prune_command">cache_prune_command() (in module irdl.cli)</a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="_autosummary/irdl.cli.html#irdl.cli.cache_size_command">cache_size_command() (in module irdl.cli)</a>
+</li>
+      <li><a href="_generated/datasets/cipic_dataset.html#irdl.CipicDataset">CipicDataset (class in irdl)</a>
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom.CipicDataset">(class in irdl.datasets.sonicom)</a>
+</li>
+      </ul></li>
+      <li><a href="_autosummary/irdl.logging.html#irdl.logging.RichProgressBar.close">close() (irdl.logging.RichProgressBar method)</a>
+</li>
+      <li><a href="_autosummary/irdl.logging.html#irdl.logging.configure_cli_logging">configure_cli_logging() (in module irdl.logging)</a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="D">D</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="_autosummary/irdl.base.html#irdl.base.DatasetCategory">DatasetCategory (class in irdl.base)</a>
+</li>
+      <li><a href="_generated/datasets/dechorate_dataset.html#irdl.DechorateDataset">DechorateDataset (class in irdl)</a>
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.barilan.html#irdl.datasets.barilan.DechorateDataset">(class in irdl.datasets.barilan)</a>
+</li>
+      </ul></li>
+      <li><a href="_generated/datasets/ari_dataset.html#irdl.AriDataset.doi">doi (irdl.AriDataset attribute)</a>
+
+      <ul>
+        <li><a href="_autosummary/irdl.base.html#irdl.base.BaseDataset.doi">(irdl.base.BaseDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/bras_rs8_dataset.html#irdl.BrasRs8Dataset.doi">(irdl.BrasRs8Dataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/cipic_dataset.html#irdl.CipicDataset.doi">(irdl.CipicDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.aalto.html#irdl.datasets.aalto.MrtdDataset.doi">(irdl.datasets.aalto.MrtdDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.BrasRs8Dataset.doi">(irdl.datasets.akt.BrasRs8Dataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.FabianDataset.doi">(irdl.datasets.akt.FabianDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.HutubsDataset.doi">(irdl.datasets.akt.HutubsDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.barilan.html#irdl.datasets.barilan.DechorateDataset.doi">(irdl.datasets.barilan.DechorateDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.esat.html#irdl.datasets.esat.MyriadDataset.doi">(irdl.datasets.esat.MyriadDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.iks.html#irdl.datasets.iks.MirdDataset.doi">(irdl.datasets.iks.MirdDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.MiracleDataset.doi">(irdl.datasets.ista.MiracleDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.SrirachaDataset.doi">(irdl.datasets.ista.SrirachaDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom.AriDataset.doi">(irdl.datasets.sonicom.AriDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom.CipicDataset.doi">(irdl.datasets.sonicom.CipicDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom.SadieDataset.doi">(irdl.datasets.sonicom.SadieDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.uec.html#irdl.datasets.uec.Meshgrid3dDataset.doi">(irdl.datasets.uec.Meshgrid3dDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/dechorate_dataset.html#irdl.DechorateDataset.doi">(irdl.DechorateDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/fabian_dataset.html#irdl.FabianDataset.doi">(irdl.FabianDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/hutubs_dataset.html#irdl.HutubsDataset.doi">(irdl.HutubsDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/meshgrid3d_dataset.html#irdl.Meshgrid3dDataset.doi">(irdl.Meshgrid3dDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/miracle_dataset.html#irdl.MiracleDataset.doi">(irdl.MiracleDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/mird_dataset.html#irdl.MirdDataset.doi">(irdl.MirdDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/mrtd_dataset.html#irdl.MrtdDataset.doi">(irdl.MrtdDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/myriad_dataset.html#irdl.MyriadDataset.doi">(irdl.MyriadDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/sadie_dataset.html#irdl.SadieDataset.doi">(irdl.SadieDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/sriracha_dataset.html#irdl.SrirachaDataset.doi">(irdl.SrirachaDataset attribute)</a>
+</li>
+      </ul></li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="_autosummary/irdl.repositories.html#irdl.repositories.doi_to_repository">doi_to_repository() (in module irdl.repositories)</a>
+</li>
+      <li><a href="_autosummary/irdl.base.html#irdl.base.BaseDataset.download">download() (irdl.base.BaseDataset method)</a>
+</li>
+      <li><a href="_autosummary/irdl.repositories.html#irdl.repositories.DSpaceRepository.download_url">download_url() (irdl.repositories.DSpaceRepository method)</a>
+</li>
+      <li><a href="_autosummary/irdl.repositories.html#irdl.repositories.DSpaceRepository">DSpaceRepository (class in irdl.repositories)</a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="E">E</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="_autosummary/irdl.logging.html#irdl.logging.LoggerForwarder.emit">emit() (irdl.logging.LoggerForwarder method)</a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="F">F</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="_generated/datasets/fabian_dataset.html#irdl.FabianDataset">FabianDataset (class in irdl)</a>
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.FabianDataset">(class in irdl.datasets.akt)</a>
+</li>
+      </ul></li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="_autosummary/irdl.repositories.html#irdl.repositories.DSpaceRepository.file_size">file_size() (irdl.repositories.DSpaceRepository method)</a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="G">G</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="_generated/datasets/ari_dataset.html#irdl.AriDataset.get">get() (irdl.AriDataset class method)</a>
+
+      <ul>
+        <li><a href="_generated/datasets/bras_rs8_dataset.html#irdl.BrasRs8Dataset.get">(irdl.BrasRs8Dataset class method)</a>
+</li>
+        <li><a href="_generated/datasets/cipic_dataset.html#irdl.CipicDataset.get">(irdl.CipicDataset class method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.aalto.html#irdl.datasets.aalto.MrtdDataset.get">(irdl.datasets.aalto.MrtdDataset class method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.BrasRs8Dataset.get">(irdl.datasets.akt.BrasRs8Dataset class method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.FabianDataset.get">(irdl.datasets.akt.FabianDataset class method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.HutubsDataset.get">(irdl.datasets.akt.HutubsDataset class method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.barilan.html#irdl.datasets.barilan.DechorateDataset.get">(irdl.datasets.barilan.DechorateDataset class method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.esat.html#irdl.datasets.esat.MyriadDataset.get">(irdl.datasets.esat.MyriadDataset class method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.iks.html#irdl.datasets.iks.MirdDataset.get">(irdl.datasets.iks.MirdDataset class method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.MiracleDataset.get">(irdl.datasets.ista.MiracleDataset class method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.SrirachaDataset.get">(irdl.datasets.ista.SrirachaDataset class method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom.AriDataset.get">(irdl.datasets.sonicom.AriDataset class method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom.CipicDataset.get">(irdl.datasets.sonicom.CipicDataset class method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom.SadieDataset.get">(irdl.datasets.sonicom.SadieDataset class method)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.uec.html#irdl.datasets.uec.Meshgrid3dDataset.get">(irdl.datasets.uec.Meshgrid3dDataset class method)</a>
+</li>
+        <li><a href="_generated/datasets/dechorate_dataset.html#irdl.DechorateDataset.get">(irdl.DechorateDataset class method)</a>
+</li>
+        <li><a href="_generated/datasets/fabian_dataset.html#irdl.FabianDataset.get">(irdl.FabianDataset class method)</a>
+</li>
+        <li><a href="_generated/datasets/hutubs_dataset.html#irdl.HutubsDataset.get">(irdl.HutubsDataset class method)</a>
+</li>
+        <li><a href="_generated/datasets/meshgrid3d_dataset.html#irdl.Meshgrid3dDataset.get">(irdl.Meshgrid3dDataset class method)</a>
+</li>
+        <li><a href="_generated/datasets/miracle_dataset.html#irdl.MiracleDataset.get">(irdl.MiracleDataset class method)</a>
+</li>
+        <li><a href="_generated/datasets/mird_dataset.html#irdl.MirdDataset.get">(irdl.MirdDataset class method)</a>
+</li>
+        <li><a href="_generated/datasets/mrtd_dataset.html#irdl.MrtdDataset.get">(irdl.MrtdDataset class method)</a>
+</li>
+        <li><a href="_generated/datasets/myriad_dataset.html#irdl.MyriadDataset.get">(irdl.MyriadDataset class method)</a>
+</li>
+        <li><a href="_generated/datasets/sadie_dataset.html#irdl.SadieDataset.get">(irdl.SadieDataset class method)</a>
+</li>
+        <li><a href="_generated/datasets/sriracha_dataset.html#irdl.SrirachaDataset.get">(irdl.SrirachaDataset class method)</a>
+</li>
+      </ul></li>
+  </ul></td>
+</tr></table>
+
+<h2 id="H">H</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="_autosummary/irdl.base.html#irdl.base.DatasetCategory.HEAD_RELATED_IMPULSE_RESPONSES">HEAD_RELATED_IMPULSE_RESPONSES (irdl.base.DatasetCategory attribute)</a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="_generated/datasets/hutubs_dataset.html#irdl.HutubsDataset">HutubsDataset (class in irdl)</a>
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.HutubsDataset">(class in irdl.datasets.akt)</a>
+</li>
+      </ul></li>
+  </ul></td>
+</tr></table>
+
+<h2 id="I">I</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="_autosummary/irdl.repositories.html#irdl.repositories.DSpaceRepository.initialize">initialize() (irdl.repositories.DSpaceRepository class method)</a>
+</li>
+      <li>
+    irdl.base
+
+      <ul>
+        <li><a href="_autosummary/irdl.base.html#module-irdl.base">module</a>
+</li>
+      </ul></li>
+      <li>
+    irdl.cli
+
+      <ul>
+        <li><a href="_autosummary/irdl.cli.html#module-irdl.cli">module</a>
+</li>
+      </ul></li>
+      <li>
+    irdl.config
+
+      <ul>
+        <li><a href="_autosummary/irdl.config.html#module-irdl.config">module</a>
+</li>
+      </ul></li>
+      <li>
+    irdl.datasets.aalto
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.aalto.html#module-irdl.datasets.aalto">module</a>
+</li>
+      </ul></li>
+      <li>
+    irdl.datasets.akt
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.akt.html#module-irdl.datasets.akt">module</a>
+</li>
+      </ul></li>
+      <li>
+    irdl.datasets.barilan
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.barilan.html#module-irdl.datasets.barilan">module</a>
+</li>
+      </ul></li>
+      <li>
+    irdl.datasets.esat
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.esat.html#module-irdl.datasets.esat">module</a>
+</li>
+      </ul></li>
+      <li>
+    irdl.datasets.iks
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.iks.html#module-irdl.datasets.iks">module</a>
+</li>
+      </ul></li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li>
+    irdl.datasets.ista
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.ista.html#module-irdl.datasets.ista">module</a>
+</li>
+      </ul></li>
+      <li>
+    irdl.datasets.sonicom
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#module-irdl.datasets.sonicom">module</a>
+</li>
+      </ul></li>
+      <li>
+    irdl.datasets.uec
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.uec.html#module-irdl.datasets.uec">module</a>
+</li>
+      </ul></li>
+      <li>
+    irdl.downloader
+
+      <ul>
+        <li><a href="_autosummary/irdl.downloader.html#module-irdl.downloader">module</a>
+</li>
+      </ul></li>
+      <li>
+    irdl.logging
+
+      <ul>
+        <li><a href="_autosummary/irdl.logging.html#module-irdl.logging">module</a>
+</li>
+      </ul></li>
+      <li>
+    irdl.repositories
+
+      <ul>
+        <li><a href="_autosummary/irdl.repositories.html#module-irdl.repositories">module</a>
+</li>
+      </ul></li>
+      <li>
+    irdl.utils
+
+      <ul>
+        <li><a href="_autosummary/irdl.utils.html#module-irdl.utils">module</a>
+</li>
+      </ul></li>
+      <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.IstaBaseDataset">IstaBaseDataset (class in irdl.datasets.ista)</a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="L">L</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="_autosummary/irdl.cli.html#irdl.cli.list_datasets">list_datasets() (in module irdl.cli)</a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="_autosummary/irdl.utils.html#irdl.utils.load_hash_registry">load_hash_registry() (in module irdl.utils)</a>
+</li>
+      <li><a href="_autosummary/irdl.logging.html#irdl.logging.LoggerForwarder">LoggerForwarder (class in irdl.logging)</a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="M">M</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="_autosummary/irdl.cli.html#irdl.cli.main_callback">main_callback() (in module irdl.cli)</a>
+</li>
+      <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.MiracleDataset.measurement_date">measurement_date (irdl.datasets.ista.MiracleDataset attribute)</a>
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.SrirachaDataset.measurement_date">(irdl.datasets.ista.SrirachaDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/miracle_dataset.html#irdl.MiracleDataset.measurement_date">(irdl.MiracleDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/sriracha_dataset.html#irdl.SrirachaDataset.measurement_date">(irdl.SrirachaDataset attribute)</a>
+</li>
+      </ul></li>
+      <li><a href="_generated/datasets/meshgrid3d_dataset.html#irdl.Meshgrid3dDataset">Meshgrid3dDataset (class in irdl)</a>
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.uec.html#irdl.datasets.uec.Meshgrid3dDataset">(class in irdl.datasets.uec)</a>
+</li>
+      </ul></li>
+      <li><a href="_generated/datasets/miracle_dataset.html#irdl.MiracleDataset">MiracleDataset (class in irdl)</a>
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.MiracleDataset">(class in irdl.datasets.ista)</a>
+</li>
+      </ul></li>
+      <li><a href="_generated/datasets/mird_dataset.html#irdl.MirdDataset">MirdDataset (class in irdl)</a>
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.iks.html#irdl.datasets.iks.MirdDataset">(class in irdl.datasets.iks)</a>
+</li>
+      </ul></li>
+      <li>
+    module
+
+      <ul>
+        <li><a href="_autosummary/irdl.base.html#module-irdl.base">irdl.base</a>
+</li>
+        <li><a href="_autosummary/irdl.cli.html#module-irdl.cli">irdl.cli</a>
+</li>
+        <li><a href="_autosummary/irdl.config.html#module-irdl.config">irdl.config</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.aalto.html#module-irdl.datasets.aalto">irdl.datasets.aalto</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.akt.html#module-irdl.datasets.akt">irdl.datasets.akt</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.barilan.html#module-irdl.datasets.barilan">irdl.datasets.barilan</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.esat.html#module-irdl.datasets.esat">irdl.datasets.esat</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.iks.html#module-irdl.datasets.iks">irdl.datasets.iks</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.ista.html#module-irdl.datasets.ista">irdl.datasets.ista</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#module-irdl.datasets.sonicom">irdl.datasets.sonicom</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.uec.html#module-irdl.datasets.uec">irdl.datasets.uec</a>
+</li>
+        <li><a href="_autosummary/irdl.downloader.html#module-irdl.downloader">irdl.downloader</a>
+</li>
+        <li><a href="_autosummary/irdl.logging.html#module-irdl.logging">irdl.logging</a>
+</li>
+        <li><a href="_autosummary/irdl.repositories.html#module-irdl.repositories">irdl.repositories</a>
+</li>
+        <li><a href="_autosummary/irdl.utils.html#module-irdl.utils">irdl.utils</a>
+</li>
+      </ul></li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="_generated/datasets/mrtd_dataset.html#irdl.MrtdDataset">MrtdDataset (class in irdl)</a>
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.aalto.html#irdl.datasets.aalto.MrtdDataset">(class in irdl.datasets.aalto)</a>
+</li>
+      </ul></li>
+      <li><a href="_generated/datasets/myriad_dataset.html#irdl.MyriadDataset">MyriadDataset (class in irdl)</a>
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.esat.html#irdl.datasets.esat.MyriadDataset">(class in irdl.datasets.esat)</a>
+</li>
+      </ul></li>
+  </ul></td>
+</tr></table>
+
+<h2 id="N">N</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="_generated/datasets/ari_dataset.html#irdl.AriDataset.name">name (irdl.AriDataset attribute)</a>
+
+      <ul>
+        <li><a href="_autosummary/irdl.base.html#irdl.base.BaseDataset.name">(irdl.base.BaseDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/bras_rs8_dataset.html#irdl.BrasRs8Dataset.name">(irdl.BrasRs8Dataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/cipic_dataset.html#irdl.CipicDataset.name">(irdl.CipicDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.aalto.html#irdl.datasets.aalto.MrtdDataset.name">(irdl.datasets.aalto.MrtdDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.BrasRs8Dataset.name">(irdl.datasets.akt.BrasRs8Dataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.FabianDataset.name">(irdl.datasets.akt.FabianDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.HutubsDataset.name">(irdl.datasets.akt.HutubsDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.barilan.html#irdl.datasets.barilan.DechorateDataset.name">(irdl.datasets.barilan.DechorateDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.esat.html#irdl.datasets.esat.MyriadDataset.name">(irdl.datasets.esat.MyriadDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.iks.html#irdl.datasets.iks.MirdDataset.name">(irdl.datasets.iks.MirdDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.MiracleDataset.name">(irdl.datasets.ista.MiracleDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.SrirachaDataset.name">(irdl.datasets.ista.SrirachaDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom.AriDataset.name">(irdl.datasets.sonicom.AriDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom.CipicDataset.name">(irdl.datasets.sonicom.CipicDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom.SadieDataset.name">(irdl.datasets.sonicom.SadieDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.uec.html#irdl.datasets.uec.Meshgrid3dDataset.name">(irdl.datasets.uec.Meshgrid3dDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/dechorate_dataset.html#irdl.DechorateDataset.name">(irdl.DechorateDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/fabian_dataset.html#irdl.FabianDataset.name">(irdl.FabianDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/hutubs_dataset.html#irdl.HutubsDataset.name">(irdl.HutubsDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/meshgrid3d_dataset.html#irdl.Meshgrid3dDataset.name">(irdl.Meshgrid3dDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/miracle_dataset.html#irdl.MiracleDataset.name">(irdl.MiracleDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/mird_dataset.html#irdl.MirdDataset.name">(irdl.MirdDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/mrtd_dataset.html#irdl.MrtdDataset.name">(irdl.MrtdDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/myriad_dataset.html#irdl.MyriadDataset.name">(irdl.MyriadDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/sadie_dataset.html#irdl.SadieDataset.name">(irdl.SadieDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/sriracha_dataset.html#irdl.SrirachaDataset.name">(irdl.SrirachaDataset attribute)</a>
+</li>
+      </ul></li>
+  </ul></td>
+</tr></table>
+
+<h2 id="P">P</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="_autosummary/irdl.repositories.html#irdl.repositories.DSpaceRepository.populate_registry">populate_registry() (irdl.repositories.DSpaceRepository method)</a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="_autosummary/irdl.base.html#irdl.base.BaseDataset.process">process() (irdl.base.BaseDataset method)</a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="R">R</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="_autosummary/irdl.logging.html#irdl.logging.RichProgressBar.reset">reset() (irdl.logging.RichProgressBar method)</a>
+</li>
+      <li><a href="_autosummary/irdl.logging.html#irdl.logging.RichProgressBar">RichProgressBar (class in irdl.logging)</a>
+</li>
+      <li><a href="_autosummary/irdl.base.html#irdl.base.DatasetCategory.ROOM_IMPULSE_RESPONSES">ROOM_IMPULSE_RESPONSES (irdl.base.DatasetCategory attribute)</a>
+</li>
+      <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.MiracleDataset.room_type">room_type (irdl.datasets.ista.MiracleDataset attribute)</a>
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.SrirachaDataset.room_type">(irdl.datasets.ista.SrirachaDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/miracle_dataset.html#irdl.MiracleDataset.room_type">(irdl.MiracleDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/sriracha_dataset.html#irdl.SrirachaDataset.room_type">(irdl.SrirachaDataset attribute)</a>
+</li>
+      </ul></li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.MiracleDataset.room_volume">room_volume (irdl.datasets.ista.MiracleDataset attribute)</a>
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.SrirachaDataset.room_volume">(irdl.datasets.ista.SrirachaDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/miracle_dataset.html#irdl.MiracleDataset.room_volume">(irdl.MiracleDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/sriracha_dataset.html#irdl.SrirachaDataset.room_volume">(irdl.SrirachaDataset attribute)</a>
+</li>
+      </ul></li>
+  </ul></td>
+</tr></table>
+
+<h2 id="S">S</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="_generated/datasets/sadie_dataset.html#irdl.SadieDataset">SadieDataset (class in irdl)</a>
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom.SadieDataset">(class in irdl.datasets.sonicom)</a>
+</li>
+      </ul></li>
+      <li><a href="_generated/datasets/cipic_dataset.html#irdl.CipicDataset.sonicom_database_id">sonicom_database_id (irdl.CipicDataset attribute)</a>
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.FabianDataset.sonicom_database_id">(irdl.datasets.akt.FabianDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.akt.html#irdl.datasets.akt.HutubsDataset.sonicom_database_id">(irdl.datasets.akt.HutubsDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.barilan.html#irdl.datasets.barilan.DechorateDataset.sonicom_database_id">(irdl.datasets.barilan.DechorateDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom.CipicDataset.sonicom_database_id">(irdl.datasets.sonicom.CipicDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom.SadieDataset.sonicom_database_id">(irdl.datasets.sonicom.SadieDataset attribute)</a>
+</li>
+        <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom.SonicomBaseDataset.sonicom_database_id">(irdl.datasets.sonicom.SonicomBaseDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/dechorate_dataset.html#irdl.DechorateDataset.sonicom_database_id">(irdl.DechorateDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/fabian_dataset.html#irdl.FabianDataset.sonicom_database_id">(irdl.FabianDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/hutubs_dataset.html#irdl.HutubsDataset.sonicom_database_id">(irdl.HutubsDataset attribute)</a>
+</li>
+        <li><a href="_generated/datasets/sadie_dataset.html#irdl.SadieDataset.sonicom_database_id">(irdl.SadieDataset attribute)</a>
+</li>
+      </ul></li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="_autosummary/irdl.datasets.sonicom.html#irdl.datasets.sonicom.SonicomBaseDataset">SonicomBaseDataset (class in irdl.datasets.sonicom)</a>
+</li>
+      <li><a href="_autosummary/irdl.logging.html#irdl.logging.spin">spin() (in module irdl.logging)</a>
+</li>
+      <li><a href="_generated/datasets/sriracha_dataset.html#irdl.SrirachaDataset">SrirachaDataset (class in irdl)</a>
+
+      <ul>
+        <li><a href="_autosummary/irdl.datasets.ista.html#irdl.datasets.ista.SrirachaDataset">(class in irdl.datasets.ista)</a>
+</li>
+      </ul></li>
+      <li><a href="_autosummary/irdl.logging.html#irdl.logging.StdoutCapture">StdoutCapture (class in irdl.logging)</a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="T">T</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="_autosummary/irdl.logging.html#irdl.logging.RichProgressBar.total">total (irdl.logging.RichProgressBar property)</a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="U">U</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="_autosummary/irdl.logging.html#irdl.logging.RichProgressBar.update">update() (irdl.logging.RichProgressBar method)</a>
+</li>
+  </ul></td>
+</tr></table>
+
+
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2025-2026, Art J. R. Pelling.
+      <br/>
+    
+  </p>
+</div>
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    <br/>
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.21.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

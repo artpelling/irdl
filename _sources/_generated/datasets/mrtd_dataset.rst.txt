@@ -1,0 +1,11 @@
+``MrtdDataset``
+===============
+
+.. currentmodule:: irdl
+
+.. include:: ../../datasets/mrtd.rst
+
+.. autoclass:: MrtdDataset
+   :members:
+   :undoc-members: false
+   :show-inheritance:

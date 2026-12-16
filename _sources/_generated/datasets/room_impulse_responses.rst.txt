@@ -1,0 +1,25 @@
+Room Impulse Responses
+======================
+
+.. autosummary::
+
+   ~irdl.datasets.akt.BrasRs8Dataset
+   ~irdl.datasets.barilan.DechorateDataset
+   ~irdl.datasets.uec.Meshgrid3dDataset
+   ~irdl.datasets.ista.MiracleDataset
+   ~irdl.datasets.iks.MirdDataset
+   ~irdl.datasets.aalto.MrtdDataset
+   ~irdl.datasets.esat.MyriadDataset
+   ~irdl.datasets.ista.SrirachaDataset
+
+.. toctree::
+   :hidden:
+
+   bras_rs8_dataset
+   dechorate_dataset
+   meshgrid3d_dataset
+   miracle_dataset
+   mird_dataset
+   mrtd_dataset
+   myriad_dataset
+   sriracha_dataset

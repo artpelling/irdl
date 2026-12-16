@@ -1,0 +1,9 @@
+``DechorateDataset``
+====================
+
+.. currentmodule:: irdl
+
+.. autoclass:: DechorateDataset
+   :members:
+   :undoc-members: false
+   :show-inheritance:

@@ -1,0 +1,19 @@
+Head-Related Impulse Responses
+==============================
+
+.. autosummary::
+
+   ~irdl.datasets.sonicom.AriDataset
+   ~irdl.datasets.sonicom.CipicDataset
+   ~irdl.datasets.akt.FabianDataset
+   ~irdl.datasets.akt.HutubsDataset
+   ~irdl.datasets.sonicom.SadieDataset
+
+.. toctree::
+   :hidden:
+
+   ari_dataset
+   cipic_dataset
+   fabian_dataset
+   hutubs_dataset
+   sadie_dataset

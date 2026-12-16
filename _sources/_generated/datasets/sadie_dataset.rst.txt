@@ -1,0 +1,9 @@
+``SadieDataset``
+================
+
+.. currentmodule:: irdl
+
+.. autoclass:: SadieDataset
+   :members:
+   :undoc-members: false
+   :show-inheritance:
